@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12/20(일) 뉴스</title>
+<style>
+:root { color-scheme: light dark;
+  --bg:#fbfbfa; --fg:#1a1a1a; --muted:#6b6b6b; --line:#e4e4e1; --card:#fff; --link:#1a56c4; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#141414; --fg:#ededed; --muted:#9a9a9a; --line:#2c2c2c; --card:#1c1c1c; --link:#7fa8ff; } }
+* { box-sizing:border-box; }
+body { margin:0; padding:20px 16px 48px; background:var(--bg); color:var(--fg);
+  font:16px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  max-width:680px; margin-inline:auto; word-break:keep-all; }
+h1 { font-size:22px; margin:0 0 4px; letter-spacing:-.02em; }
+.meta { color:var(--muted); font-size:14px; margin:0 0 24px; }
+article { background:var(--card); border:1px solid var(--line); border-radius:12px;
+  padding:16px 18px; margin-bottom:14px; }
+h2 { font-size:17px; margin:0 0 6px; letter-spacing:-.01em; }
+.tag { display:inline-block; font-size:12px; color:var(--muted);
+  border:1px solid var(--line); border-radius:999px; padding:1px 9px; margin:0 0 10px; }
+p { margin:0 0 10px; }
+.gist { background:color-mix(in srgb, var(--link) 6%, transparent);
+  border-radius:9px; padding:11px 14px 11px 12px; margin:0 0 14px; }
+.gist ul { list-style:none; margin:0; padding:0; }
+.gist li { position:relative; padding-left:13px; margin:4px 0; font-size:15px; }
+.gist li::before { content:"·"; position:absolute; left:3px; color:var(--muted); }
+.bit { margin:0 0 12px; }
+.bit b { letter-spacing:-.01em; }
+.terms { border-top:1px dashed var(--line); margin-top:14px; padding-top:11px; }
+.terms p { font-size:14px; color:var(--muted); margin:0 0 7px; }
+.terms b { color:var(--fg); }
+.src { font-size:14px; margin:0; }
+a { color:var(--link); }
+b { font-weight:650; }
+.vote { display:flex; gap:8px; margin:12px 0 0; }
+.vote button { flex:0 0 auto; font:inherit; font-size:15px; line-height:1;
+  padding:7px 14px; border:1px solid var(--line); border-radius:999px;
+  background:transparent; color:var(--muted); cursor:pointer; }
+.vote button:active { transform:scale(.96); }
+.vote button[aria-pressed="true"] { border-color:var(--link); color:var(--link);
+  background:color-mix(in srgb, var(--link) 10%, transparent); font-weight:650; }
+.briefs { margin:0 0 30px; }
+.briefs h3 { font-size:13px; color:var(--muted); font-weight:650; margin:18px 0 2px;
+  padding-bottom:5px; border-bottom:1px solid var(--line); }
+.brief { padding:10px 0; border-bottom:1px solid var(--line); }
+.brief b { display:block; font-size:16px; letter-spacing:-.01em; margin-bottom:2px; }
+.brief p { font-size:15px; margin:0; }
+.brief .src { font-size:13px; margin-top:3px; }
+.brief .src a { color:var(--muted); }
+.part { font-size:15px; margin:0 0 10px; letter-spacing:-.01em; }
+footer { color:var(--muted); font-size:13px; margin-top:28px; text-align:center; }
+</style>
+</head>
+<body>
+<h1>12/20(일) 뉴스</h1>
+<p class="meta">단신 20건, 국내 6건, 해외 0건</p>
+<section class="briefs">
+<h2 class="part">오늘의 단신</h2>
+<h3>정치</h3>
+<div class="brief"><b>한미 정상회담 두고 여야 평가 엇갈려</b><p>더불어민주당은 핵추진잠수함과 원자력, 조선 분야 협력을 구체화한 의미 있는 회담이라고 평가했습니다. 국민의힘은 천문학적인 청구서와 초라한 협상 성적표뿐이라고 비판했고, 진보당은 전작권 환수가 빈손이라고 했습니다.</p><p class="src"><a href="https://www.newsis.com/view/NISX20261219_0003916091" rel="noopener">뉴시스</a>, <a href="https://www.khan.co.kr/article/202612191517001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=politic_news" rel="noopener">경향신문</a>, <a href="https://www.yna.co.kr/view/AKR20261219052751001" rel="noopener">연합뉴스</a></p></div>
+<div class="brief"><b>이 대통령, 강금실 국정원장과 홍익표 통일부 장관 임명</b><p>미국을 방문 중인 이재명 대통령이 19일 임명안을 재가해, 지난달 23일 지명한 장관급 후보자 5명이 모두 순방 기간에 임명됐습니다. 국민의힘은 야당 검증과 국민 비판을 무시한 임명 강행이라고 비판했습니다.</p><p class="src"><a href="https://www.donga.com/news/Politics/article/all/20261219/135229867/1" rel="noopener">동아일보</a>, <a href="https://www.khan.co.kr/article/202612191344001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=politic_news" rel="noopener">경향신문</a></p></div>
+<div class="brief"><b>정부심판론 53%, 국민의힘 중도층 지지는 24%</b><p>조희대 대법원장 탄핵소추와 한준호 행정안전부 장관 임명 여파로 당정 지지율이 함께 떨어졌지만, 국민의힘이 반사이익을 얻지 못하고 있다고 연합뉴스가 전했습니다.</p><p class="src"><a href="https://www.yna.co.kr/view/AKR20261219047200001" rel="noopener">연합뉴스</a>, <a href="https://www.hankyung.com/article/2026122006387" rel="noopener">한국경제</a></p></div>
+<div class="brief"><b>조희대 탄핵 규탄 학생총회, 연세대와 중앙대로 이어져</b><p>고려대 학생총회가 탄핵소추 규탄 입장을 의결한 데 이어 중앙대는 21일, 연세대는 22일 0시에 학생총회를 엽니다. 이화여대도 소집 요건을 채웠습니다.</p><p class="src"><a href="https://www.yna.co.kr/view/AKR20261219060300004" rel="noopener">연합뉴스</a>, <a href="https://www.donga.com/news/Politics/article/all/20261219/135230355/2" rel="noopener">동아일보</a></p></div>
+<div class="brief"><b>국민의힘, 대법원장 탄핵 반대 국토대장정 시작</b><p>장동혁 국민의힘 대표는 19일 대구 출정식에 참석해 약 15㎞를 걸었고, 행진은 28일까지 국회까지 약 360㎞를 이어갑니다. 같은 날 서울 도심에서는 탄핵 찬성 집회와 반대 집회가 함께 열렸습니다.</p><p class="src"><a href="https://www.donga.com/news/Politics/article/all/20261219/135230001/1" rel="noopener">동아일보</a>, <a href="https://www.yna.co.kr/view/AKR20261219033701001" rel="noopener">연합뉴스</a>, <a href="https://www.khan.co.kr/article/202612191828001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=politic_news" rel="noopener">경향신문</a></p></div>
+<div class="brief"><b>연말 본회의 앞두고 여야 필리버스터 대치</b><p>더불어민주당은 22일과 29일 본회의에서 주택공급 3법과 청해부대 파병 연장 동의안 등을 처리할 방침이고, 국민의힘은 필리버스터를 예고했습니다. 민주당 원내 관계자는 양당 원내지도부 협상이 이어지고 있다고 말했습니다.</p><p class="src"><a href="https://www.newsis.com/view/NISX20261218_0003915643" rel="noopener">뉴시스</a>, <a href="https://www.yna.co.kr/view/AKR20261219039300001" rel="noopener">연합뉴스</a>, <a href="https://www.mt.co.kr/society/2026/12/20/2026121814483083449" rel="noopener">머니투데이</a></p></div>
+<div class="brief"><b>민주당 김남희 의원, 조희대 탄핵 추진 과정 공개 사과</b><p>국회 법제사법위원인 김 의원은 19일 당내 숙의와 국민 설득이 부족했다고 밝혔습니다. 탄핵을 서둘러야 한다고 주장했던 당내 강경파의 태도도 무책임하다고 비판했습니다.</p><p class="src"><a href="https://www.khan.co.kr/article/202612191311001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=politic_news" rel="noopener">경향신문</a>, <a href="https://www.hankyung.com/article/2026121901257" rel="noopener">한국경제</a></p></div>
+<div class="brief"><b>김정은, 당 전원회의 이틀째 내년 사업방향 연설</b><p>조선중앙통신과 노동신문은 20일 김정은 북한 국무위원장이 19일 회의에서 &#x27;중요 연설&#x27;을 했다고 보도했으나 구체적인 내용은 공개하지 않았습니다. 내년도 국가예산안 등도 의제로 다뤄졌습니다.</p><p class="src"><a href="https://www.newsis.com/view/NISX20261220_0003916153" rel="noopener">뉴시스</a>, <a href="https://www.donga.com/news/Politics/article/all/20261220/135230509/1" rel="noopener">동아일보</a></p></div>
+<div class="brief"><b>조국, 김민석 대표의 국민 배당 제안 비판</b><p>조국 조국혁신당 혁신정책연구원장은 19일 국민에게 배당 100만원을 준다고 민주당을 찍지 않는다고 말했습니다.</p><p class="src"><a href="https://www.yna.co.kr/view/AKR20261219054700001" rel="noopener">연합뉴스</a>, <a href="https://www.hankyung.com/article/2026121903957" rel="noopener">한국경제</a>, <a href="https://www.hani.co.kr/arti/politics/assembly/1292750.html" rel="noopener">한겨레</a></p></div>
+<h3>사회</h3>
+<div class="brief"><b>서울대 텝스 개인정보 유출, 홈페이지 일시 폐쇄</b><p>텝스관리위원회는 이달 14일부터 16일까지 성명, 생년월일, 휴대전화번호 등이 유출됐고 17일 오후 3시경 이를 인지했다고 19일 밝혔습니다. 시험 접수 기간은 연장됩니다.</p><p class="src"><a href="https://www.donga.com/news/Society/article/all/20261219/135230044/1" rel="noopener">동아일보</a></p></div>
+<div class="brief"><b>강원 산지에 최대 30㎝ 눈 더 내려</b><p>한겨레는 이미 눈이 쌓인 강원 산지에 눈이 더 내린다고 전했습니다.</p><p class="src"><a href="https://www.hani.co.kr/arti/science/science_general/1292759.html" rel="noopener">한겨레</a></p></div>
+<h3>경제</h3>
+<div class="brief"><b>한은 본점 지방 이전 놓고 대통령과 노조 맞서</b><p>이재명 대통령은 지방 이전에 협조를 바란다며 국가 정책에 예외가 없다고 말했습니다. 한국은행 노조는 19일 집회를 열고 다음 주 발표 전에 정부와 여당이 공개 토론에 나서라고 요구했습니다.</p><p class="src"><a href="https://www.hankyung.com/article/2026121903647" rel="noopener">한국경제</a>, <a href="https://www.khan.co.kr/article/202612191635001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news" rel="noopener">경향신문</a>, <a href="https://www.hani.co.kr/arti/economy/economy_general/1292748.html" rel="noopener">한겨레</a></p></div>
+<div class="brief"><b>은마 76㎡ 29억5500만원 거래, 재건축 단지 하락 거래 잇따라</b><p>강남권 재건축초과이익환수제 대상 아파트에서 최고가보다 수억원 낮은 거래가 나오고 있습니다. 은마아파트 전용 76㎡는 지난달 23일 최고가 38억원보다 8억4500만원(22.2%) 낮게 거래됐습니다.</p><p class="src"><a href="https://www.newsis.com/view/NISX20261218_0003915165" rel="noopener">뉴시스</a></p></div>
+<div class="brief"><b>올해 자동차 수출 281만 대 전망, 2016년 이후 최대</b><p>수출은 전년보다 2.7% 늘지만 내수 판매는 1.3% 줄고 국산차 판매는 4.8% 감소할 것으로 예상됩니다. 내년에는 수출과 국내 생산이 각각 2.1%, 1.2% 줄어들 전망입니다.</p><p class="src"><a href="https://www.donga.com/news/Economy/article/all/20261220/135230548/1" rel="noopener">동아일보</a></p></div>
+<div class="brief"><b>엔비디아 이사회, 젠슨 황 복귀 경위 미 의회에 설명</b><p>뉴욕타임스에 따르면 이사회는 16일 코리 부커 민주당 상원의원에게 서한을 보내, 사임 11일 만에 복직한 황 최고경영자에게 마땅한 후임자가 없었다고 밝혔습니다.</p><p class="src"><a href="https://www.newsis.com/view/NISX20261220_0003916129" rel="noopener">뉴시스</a></p></div>
+<h3>세계</h3>
+<div class="brief"><b>텔아비브 반정부 시위 충돌, 경찰 29명 부상</b><p>베냐민 네타냐후 전 이스라엘 총리가 촉구한 집회에서 지지자들이 가디 아이젠코트 총리의 새 정부에 반대하며 돌을 던졌고 20명이 체포됐습니다. 아이젠코트 총리는 자제를 요청했습니다.</p><p class="src"><a href="https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government" rel="noopener">The Guardian</a>, <a href="https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html" rel="noopener">뉴욕타임스</a>, <a href="https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government" rel="noopener">SCMP</a></p></div>
+<div class="brief"><b>미 정보당국, 세르비아 공장 폭발 배후로 러시아 지목</b><p>뉴욕타임스는 미국 정보당국이 16명이 숨진 세르비아 폭약 공장 폭발의 배후로 러시아군 정보총국(GRU)을 지목했다고 보도했습니다. 세르비아가 우크라이나에 무기를 우회 공급한 데 따른 것이라는 분석이 나옵니다.</p><p class="src"><a href="https://www.chosun.com/international/international_general/2026/12/20/MUZDGMZSGQZTEZBUGIZDKMJRGM/" rel="noopener">조선일보</a>, <a href="https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html" rel="noopener">뉴욕타임스</a>, <a href="https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says" rel="noopener">SCMP</a></p></div>
+<div class="brief"><b>호르무즈 해협서 하루 새 유조선 4척 폭발</b><p>이란 이슬람혁명수비대는 19일 원유를 옮겨 싣던 선박이나 비인가 항로를 지나던 규정 위반 선박에서 폭발과 화재가 났다고 발표했습니다.</p><p class="src"><a href="https://www.chosun.com/international/international_general/2026/12/20/HAZDANBZMMYDIODBGVSWGNRTMU/" rel="noopener">조선일보</a></p></div>
+<div class="brief"><b>유엔, 사무총장 후임 못 정해 대행 체제로</b><p>안전보장이사회는 7월부터 11차례 예비투표를 하고도 31일 임기가 끝나는 안토니우 구테흐스 사무총장의 후임을 정하지 못했습니다. 안보리는 월요일 회의에서 대행 선임을 공식화합니다.</p><p class="src"><a href="https://www.chosun.com/international/international_general/2026/12/20/BVL2BFN6DNEJJDHYXVKQI45JDI/" rel="noopener">조선일보</a>, <a href="https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss" rel="noopener">알자지라</a></p></div>
+<div class="brief"><b>프랑스 예산안 통과 뒤 전국 반정부 시위</b><p>세바스티앵 르코르뉘 프랑스 총리는 금요일 여러 차례 불신임 투표를 넘겨 예산안을 통과시켰습니다. 토요일 시위에서 경찰은 최루가스를 썼고 수백 명을 체포했으며 파리 행진은 금지됐습니다.</p><p class="src"><a href="https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html" rel="noopener">뉴욕타임스</a>, <a href="https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests" rel="noopener">The Guardian</a>, <a href="https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss" rel="noopener">알자지라</a></p></div>
+</section>
+<h2 class="part">깊이 읽기</h2>
+<article id="9c17f71c">
+<h2>1. 조희대 탄핵심판, 21일 답변서 제출 뒤 본격화</h2>
+<p class="tag">국내 · 제도</p>
+<div class="gist"><ul>
+<li>조희대 대법원장 측은 국회의 탄핵소추권 남용을 골자로 한 답변서를 21일 헌법재판소 재판관회의 전에 낼 계획입니다.</li>
+<li>헌재는 21일 오후 3시 두 번째 재판관회의를 열고, 양측은 22일까지 증거 목록과 입증계획을 내야 합니다.</li>
+<li>전국법관대표회의 임시회의는 21일, 서울중앙지법 전체판사회의는 23일에 열립니다.</li>
+</ul></div>
+<p class="bit"><b>🏛️ 지금 어디까지 왔나:</b> 국회 본회의는 지난 10일 조 대법원장 탄핵소추안을 가결했고, 심판은 같은 날 개시됐습니다. 조 대법원장은 지난 14일 이종석 전 헌법재판소장 등을 대리인으로 선임했습니다. 연합뉴스는 재판관들이 21일 회의에서 본안에 관한 의견을 처음으로 교환할 것으로 전망했습니다.</p>
+<p class="bit"><b>⚖️ 조 대법원장 측은 조기 각하를 노린다:</b> 조 대법원장 측은 위헌·위법성이 입증되지 않았는데도 정치적 의도로 탄핵을 추진했다며 본안 판단 전에 각하해야 한다고 봅니다. 이종석 변호사는 지난 18일 &quot;주된 내용은 소추권 남용에 초점을 맞춰 작성했다&quot;고 말했습니다. 본안을 살펴도 모든 소추 사유가 기각돼야 한다는 입장입니다.</p>
+<p class="bit"><b>📚 남용 주장이 받아들여진 선례는 없다:</b> 앞선 탄핵심판에서 피청구인 측의 탄핵소추권 남용 주장이 받아들여진 사례는 없습니다. 헌재는 윤석열 전 대통령 사건에서도 헌법 내지 법률 위반 행위가 일정한 수준 이상 소명됐다며 이 주장을 물리쳤습니다. 법조계 일각에서는 현 재판관 구성을 고려하면 조기 각하 가능성이 높지 않다는 관측이 나옵니다.</p>
+<p class="bit"><b>🔍 소추 사유를 두고 맞선 대목:</b> 쟁점으로는 대법관 재제청 갈등과 12·3 비상계엄 당시 &#x27;사법권 수호 조치 의무&#x27;를 다하지 않았다는 부작위 주장이 거론됩니다. 조 대법원장 측은 청와대의 대법관 제청 후보자 거부 절차가 헌법이나 법률에 명시돼 있지 않아 위헌성을 주장할 근거가 빈약하다고 봅니다. 부작위 주장에는 이상민 전 행정안전부 장관 탄핵심판 결정문이 제출될 가능성이 거론됩니다.</p>
+<p class="bit"><b>🗣️ 탄핵 동기를 둘러싼 양측 설명:</b> 조 대법원장 측은 이번 소추가 지난달 19일 한덕수 전 국무총리 전원합의체 판결에 대한 불복이나 민주당 내 정치적 결집이 주된 목적이라고 주장합니다. 정청래 전 민주당 대표의 지난 16일 유튜브 발언도 증거에 포함될 전망입니다. 김민석 민주당 대표는 분위기 형성 차원에서 탄핵소추가 추진되는 경우는 없다고 봐야 한다고 해명했습니다.</p>
+<p class="bit"><b>🗓️ 남은 절차와 일정:</b> 조 대법원장 측은 답변서를 낸 뒤 직무정지 상태를 풀어달라는 가처분 신청과 일부 재판관에 대한 기피 신청 여부를 검토합니다. 전국법관대표회의는 21일 오전 10시 임시회의에서 탄핵소추 의결에 대한 의견 표명을 논의합니다. 23일 오후 3시에는 소속 법관 352명 중 76명이 동의해 소집 요건을 채운 서울중앙지법 전체판사회의가 열립니다.</p>
+<div class="terms">
+<p><b>각하</b> 청구가 형식 요건을 갖추지 못했다고 보고 내용을 따지지 않은 채 끝내는 결정입니다.</p>
+<p><b>기피 신청</b> 공정한 재판을 기대하기 어려운 사정이 있는 재판관을 그 사건에서 빼 달라고 요청하는 절차입니다.</p>
+<p><b>부작위</b> 해야 할 일을 하지 않는 것을 뜻하는 법률 용어입니다.</p>
+</div>
+<p class="src"><a href="https://www.newsis.com/view/NISX20261219_0003916084" rel="noopener">뉴시스</a> · <a href="https://www.yna.co.kr/view/AKR20261219048900004" rel="noopener">연합뉴스</a></p>
+<div class="vote" data-aid="9c17f71c" data-src="뉴시스" data-cat="제도" data-slot="domestic"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<article id="d01650f0">
+<h2>2. 새해 은행 가계대출 한도 재설정, 증가율 3% 안팎 거론</h2>
+<p class="tag">국내 · 제도</p>
+<div class="gist"><ul>
+<li>금융당국은 내년에도 가계부채 관리 기조를 유지하지만, 은행별 한도가 새로 정해져 실수요자의 자금 조달에는 다소 숨통이 트일 전망입니다.</li>
+<li>5대 은행의 올해 총량 관리 대상 가계대출 증가액은 5조5천660억원으로 연간 목표치 7조1천121억원보다 21.7% 적습니다.</li>
+<li>개별 은행의 내년 증가율 목표치는 다음 달 당국과 은행 간 협의를 거쳐 최종 결정됩니다.</li>
+</ul></div>
+<p class="bit"><b>📊 올해 한도는 1조5천억원 남았다:</b> 5대 은행의 17일 기준 정책대출 제외 가계대출 잔액은 652조5천884억원으로 작년 말보다 8조7천69억원 늘었습니다. 집단대출 증가분 3조1천409억원을 빼면 총량 관리 대상 증가액은 5조5천660억원입니다. 연간 목표치보다 1조5천461억원 적습니다. 다만 A 은행과 B 은행은 목표치를 각각 6천300억원, 3천700억원가량 넘겨, 연말까지 해소하지 못하면 내년 한도에서 불이익을 받을 수 있습니다.</p>
+<p class="bit"><b>🏛️ 규제 기조는 그대로 간다:</b> 금융당국은 8월 올해 가계대출 증가율 관리 목표를 1.5%에서 3.0% 수준으로 높이고 집단대출을 금융회사별 총량 관리 대상에서 뺐습니다. 은행권에서는 내년 목표로 올해와 비슷한 3.0% 안팎이 거론됩니다. 이는 한국은행이 지난달 내놓은 내년 실질 GDP 성장률 전망치 4.1%에 못 미치는 수준입니다.</p>
+<p class="bit"><b>🔓 연초에는 문턱이 낮아진다:</b> 연합뉴스가 5대 은행에 내년 운용 계획을 물은 결과 4곳이 연초 대출 여력이 생기거나 실수요자 자금 공급에 큰 어려움이 없을 것으로 내다봤습니다. 한 시중은행 관계자는 연초에 총량 관리를 위해 시행했던 주요 조치를 해제하겠다고 밝혔습니다.</p>
+<p class="bit"><b>📉 대출 수요가 급증하진 않을 듯:</b> 한국부동산원에 따르면 이달 둘째 주 서울 아파트 매매가격은 전주보다 0.10% 떨어져 3주 연속 하락했습니다. 은행권 신용대출 등 기타 대출 증가 폭도 10월 1조7천억원에서 11월 1조1천억원으로 줄었습니다. 한 은행 관계자는 고금리로 이자 부담이 큰 점도 대출 수요를 제약하는 요인으로 꼽았습니다.</p>
+<div class="terms">
+<p><b>집단대출</b> 아파트 분양이나 재건축처럼 여러 사람이 같은 조건으로 한꺼번에 받는 대출로, 이주비·중도금·잔금대출이 여기에 듭니다.</p>
+<p><b>가계대출 총량 관리</b> 금융회사가 한 해 동안 늘릴 수 있는 가계대출 규모에 목표를 두고 그 안에서 대출을 내주게 하는 방식입니다.</p>
+</div>
+<p class="src"><a href="https://www.yna.co.kr/view/AKR20261219058200002" rel="noopener">연합뉴스</a> · <a href="https://www.hankyung.com/article/2026122006017" rel="noopener">한국경제</a></p>
+<div class="vote" data-aid="d01650f0" data-src="연합뉴스" data-cat="제도" data-slot="domestic"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<article id="68ecd30b">
+<h2>3. 종부세 개편 반영 시 5년간 세수 5조원 이상 증가 추계</h2>
+<p class="tag">국내 · 거시</p>
+<div class="gist"><ul>
+<li>국회예산정책처는 2027년부터 2031년까지 개인 주택분 종부세가 누적 10조2천154억원 걷힐 것으로 예측했습니다.</li>
+<li>현행 제도를 유지할 경우의 5조494억원과 비교해 연평균 1조332억원 늘어납니다.</li>
+<li>내년 이후 주택 공시가격이 변하지 않는다고 전제한 추계입니다.</li>
+</ul></div>
+<p class="bit"><b>💸 누가 얼마나 더 내나:</b> 주택 보유수별 5년간 종부세 증가액은 1가구 1주택자 1조1천5억원, 2주택자 2조7천689억원, 3주택자 이상 1조2천965억원으로 추계됐습니다. 연도별 예상 증가액은 2027년 5천462억원, 2028년 1조637억원, 2029년 이후 1조1천854억원입니다.</p>
+<p class="bit"><b>🏠 공제는 늘고 세율은 오른다:</b> 실거주 1주택자의 기본공제액은 12억원에서 14억원으로 늘고, 비거주 1주택은 12억원을 유지합니다. 공정시장가액비율의 법정 하한은 60%에서 70%로 높아집니다. 1주택자 기준 최고세율은 2027년 3.5%, 2028년 이후 5%로 단계적으로 오릅니다. 1가구 1주택 세액공제는 보유공제가 거주공제로 바뀌고 상한이 2027년 800만원, 2028년부터 600만원으로 적용됩니다.</p>
+<p class="bit"><b>🧮 추계에 깔린 전제:</b> 예산정책처는 1가구 1주택자가 모두 실거주자이고 평균 분납 비율 33.8%가 유지된다고 전제했습니다. 종부세 납부세액의 20%가 함께 부과되는 농어촌특별세는 뺐습니다. 자료를 제출받은 국민의힘 이종욱 의원은 세제개편이 국민의 주거 부담을 키운다며 공급 확대와 거래 정상화를 주장했습니다.</p>
+<p class="bit"><b>📈 공시가격이 남은 변수다:</b> 정부는 내년 공시가격 시세반영률을 올해와 같은 69.0%로 동결하기로 했습니다. 한국부동산원에 따르면 올 11월까지 아파트 매매가격 누적 변동률은 강남구 -3.00%, 서초구 -1.26%입니다. 반면 성북구(18.26%), 서대문구(15.43%), 강서구(14.66%) 등은 크게 올랐습니다.</p>
+<div class="terms">
+<p><b>공정시장가액비율</b> 세금을 매기는 기준 금액을 정할 때 공시가격에 곱하는 비율입니다.</p>
+<p><b>공시가격 시세반영률</b> 정부가 발표하는 공시가격이 실제 시세의 몇 퍼센트인지를 나타내는 비율입니다.</p>
+</div>
+<p class="src"><a href="https://www.yna.co.kr/view/AKR20261220004400003" rel="noopener">연합뉴스</a></p>
+<div class="vote" data-aid="68ecd30b" data-src="연합뉴스" data-cat="거시" data-slot="domestic"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<article id="9cc2ea96">
+<h2>4. 주 17시간 이하 취업자, 54시간 이상 취업자 첫 추월</h2>
+<p class="tag">국내 · 거시</p>
+<div class="gist"><ul>
+<li>11월 기준으로는 1982년 관련 통계 작성 이후 처음 있는 일입니다.</li>
+<li>지난달 주 54시간 이상 취업자는 253만2000명으로 1년 전보다 22만5000명(8.2%) 줄었습니다.</li>
+<li>취업자의 주당 평균 취업시간은 38.1시간으로 11월 기준 가장 짧았습니다.</li>
+</ul></div>
+<p class="bit"><b>⏱️ 1년 만에 순서가 바뀌었다:</b> 지난달 주 17시간 이하 취업자는 1년 전보다 12만5000명(4.8%) 늘어난 271만7000명입니다. 1년 전에는 주 54시간 이상 취업자가 16만5000명 많았으나 지난달에는 주 17시간 이하 취업자가 18만5000명 더 많았습니다.</p>
+<p class="bit"><b>📉 장시간 취업자는 10년 새 절반 아래로:</b> 주 54시간 이상 취업자는 10년 전인 2016년 11월(543만3000명)과 비교해 53.4% 줄었습니다. 반대로 주 15시간 미만 취업자는 190만6000명으로 1년 전보다 14만2000명(8.0%) 늘었고, 2016년 11월(89만3000명)의 2.1배입니다. 지난달 전체 취업자 증가 규모 9만4000명을 웃도는 증가입니다.</p>
+<p class="bit"><b>🍽️ 도소매·숙박음식점업에서 두드러졌다:</b> 지난달 도소매·숙박음식점업 취업자는 542만명으로 1년 전보다 7만3000명 줄었습니다. 이 업종의 주 15시간 미만 취업자는 40만5000명으로 5만1000명(14.4%) 늘었습니다. 올해 전체 산업의 주 15시간 미만 취업자 순증분 가운데 약 80.5%가 이 업종에서 나왔습니다.</p>
+<p class="bit"><b>🧭 제도 변화냐, 쪼개기 고용이냐:</b> 데이터처 관계자는 주 52시간제 정착, 근로문화 변화, 짧은 시간 일하는 60세 이상 고령 취업자 증가를 배경으로 설명했습니다. 김정식 연세대 경제학부 명예교수는 주휴수당과 퇴직급여 부담을 줄이려고 주 15시간 미만으로 근무시간을 쪼개 고용하는 경우도 있을 수 있다고 말했습니다. 김 교수는 비자발적인 단시간 근로가 늘면 가계 소득과 소비 여력이 줄어 내수 부진으로 이어질 수 있다고 지적했습니다.</p>
+<div class="terms">
+<p><b>주휴수당</b> 일주일에 정해진 시간 이상 일한 근로자에게 쉬는 날 하루치 임금을 더 주는 제도입니다.</p>
+</div>
+<p class="src"><a href="https://www.newsis.com/view/NISX20261219_0003915992" rel="noopener">뉴시스</a></p>
+<div class="vote" data-aid="9cc2ea96" data-src="뉴시스" data-cat="거시" data-slot="domestic"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<article id="a6f1b643">
+<h2>5. 내년 실손보험료 평균 8%에서 9% 인상 전망</h2>
+<p class="tag">국내 · 생활</p>
+<div class="gist"><ul>
+<li>실손보험료 인상 폭은 3년 연속 커질 것으로 보입니다.</li>
+<li>손보업계 실손보험의 최근 5년간 누적 적자는 10조1천400억원입니다.</li>
+<li>보험업계는 올해 5년 만에 올린 자동차보험료도 내년에 추가 인상하는 방안을 추진하고 있습니다.</li>
+</ul></div>
+<p class="bit"><b>💊 매년 1조원 넘게 적자가 난다:</b> 손보업계 실손보험 적자는 최근 5년간 매년 1조6천억원에서 2조8천억원에 이릅니다. 같은 기간 위험손해율도 매년 100%를 크게 웃돌았습니다. 보험사 대부분은 내년 희망 인상률을 최대치로 요청한 것으로 전해집니다. 보험업감독규정은 실손보험료 변경 폭이 매년 ±25%를 넘지 않도록 정하고 있습니다.</p>
+<p class="bit"><b>📈 두 자릿수에는 못 미칠 듯:</b> 보험사들이 낸 희망 인상률은 보험개발원에서 요율 검증 막바지 단계이고, 손해보험·생명보험협회가 검증과 협의가 끝나는 대로 인상률을 발표합니다. 당국 안팎에서는 올해 인상률인 7%대보다 높되 두 자릿수에 미치지 않는 수준이라는 관측이 우세합니다. 평균 인상률은 2025년 7.5%, 올해 7.8%였습니다. 실제 인상 폭은 가입한 실손보험의 세대와 상품에 따라 달라질 수 있습니다.</p>
+<p class="bit"><b>🚗 자동차보험은 100원 받아 100.8원 썼다:</b> 지난 10월까지 대형 손해보험사 4곳의 누적 손해율은 84.3%이고, 사업비율 추정치 16.5%를 합한 합산비율은 100.8%입니다. 보험업계는 합산비율이 100%를 넘은 만큼 보험료 인상 필요성을 제기합니다. 올해 손보사들은 자동차보험료를 5년 만에 인상했습니다.</p>
+<p class="bit"><b>⚖️ 인상을 막는 요인도 있다:</b> 지난 10월 대형 손보사 4개사의 손해율은 80.5%로 작년 동월 대비 6.9%포인트 낮아졌습니다. 지난 9월부터 시행된 &#x27;8주룰&#x27;도 내년 보험사 부담을 줄일 것으로 금융당국은 기대합니다. 반면 정비업계는 7%대 공임 인상률을 추가로 요구하는 것으로 전해집니다.</p>
+<div class="terms">
+<p><b>실손의료보험</b> 가입자가 실제로 낸 병원비와 약값을 보상해 주는 보험입니다.</p>
+<p><b>손해율</b> 보험사가 받은 보험료 가운데 보험금으로 내준 돈의 비율입니다.</p>
+<p><b>합산비율</b> 손해율에 사업비율을 더한 값으로, 100%를 넘으면 보험 영업에서 손해를 봤다는 뜻입니다.</p>
+</div>
+<p class="src"><a href="https://www.yna.co.kr/view/AKR20261219036100002" rel="noopener">연합뉴스</a></p>
+<div class="vote" data-aid="a6f1b643" data-src="연합뉴스" data-cat="생활" data-slot="domestic"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<article id="1329150a">
+<h2>6. 자사주 매입 한도 완화 한 달, 활용 상장사 5곳</h2>
+<p class="tag">국내 · 시장</p>
+<div class="gist"><ul>
+<li>금융위원회는 지난달 24일부터 3개월간 기업이 하루에 살 수 있는 수량을 &#x27;취득 신고 전체 수량&#x27;으로 넓혔습니다.</li>
+<li>완화 이후 자사주를 직접 사들인 34개사의 체결 353건 가운데 기존 한도 이상으로 산 사례는 12건(약 3.4%)입니다.</li>
+<li>한도를 넘겨 취득한 곳은 한화, 케이아이이, 신일전자, 서원, 대창입니다.</li>
+</ul></div>
+<p class="bit"><b>🔓 무엇이 풀렸나:</b> 기존에는 &#x27;취득 신고 주식 수의 10%&#x27;와 &#x27;이사회 결의 전 1개월간 일평균 거래량의 25%&#x27; 중 많은 수량까지 살 수 있었고, &#x27;발행주식총수의 1%&#x27;가 상한이었습니다. 금융위원회는 증시 안정 대책의 일환으로 기업이 자사주 매입에 속도를 붙일 수 있게 이 한도를 풀었습니다.</p>
+<p class="bit"><b>🏢 실제로 쓴 곳은 다섯 곳:</b> 한화는 지난달 25일부터 27일까지 3거래일간 하루에 4만주씩 자사주를 매입했습니다. 기존 일일 매입 한도 3만1천726주를 웃도는 규모입니다. 서원은 지난 7일 60만주를 사들여 기존 한도 25만9천740주를 크게 웃돌았습니다.</p>
+<p class="bit"><b>🤔 한도가 걸림돌이 아니었다:</b> 박세연 한화투자증권 연구원은 기존에 한도 때문에 자사주를 사지 못한 상장사가 많지 않았다고 말했습니다. 박 연구원 분석으로는 최근 1년간 자사주 직접 매입을 공시한 280개사 중 273개사가 기존 한도로도 11거래일 안에 전량을 주문할 수 있었습니다. 지난 3월 3차 상법 개정으로 신규 취득 자사주를 1년 이내에 소각해야 해, 결정을 내년 2월 이사회로 미루는 상장사가 있을 수 있다는 의견도 있습니다.</p>
+<p class="bit"><b>🛡️ 효과가 없다고 단정하긴 어렵다:</b> 박 연구원은 시장이 완화 조치를 변동성이 커졌을 때 쓸 수 있는 안정 장치로 받아들이고 있다고 봤습니다. 익명을 요청한 한 증권사 연구원은 증권시장안정펀드 가동 논의도 본격화하며 수급 심리가 일부 개선됐다고 말했습니다.</p>
+<div class="terms">
+<p><b>자사주</b> 회사가 자기 회사 주식을 사들여 보유하는 것으로, 소각하면 유통 주식 수가 줄어듭니다.</p>
+<p><b>증권시장안정펀드</b> 증시가 크게 흔들릴 때 주식을 사들여 시장을 안정시키려고 금융권이 돈을 모아 만드는 펀드입니다.</p>
+</div>
+<p class="src"><a href="https://www.yna.co.kr/view/AKR20261219057400008" rel="noopener">연합뉴스</a> · <a href="https://www.chosun.com/economy/stock-finance/2026/12/20/KUC2MOSFS5DRRGJ2MRVQRE3IYE/" rel="noopener">조선일보</a></p>
+<div class="vote" data-aid="1329150a" data-src="연합뉴스" data-cat="시장" data-slot="domestic"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<script>
+(function () {
+  var URL_ = "https://script.google.com/macros/s/AKfycbyKHE-fDyJBgGaeqSsSNHXRN2mdZN3mt1lYrVJUdyvs2GzAuAvyZCQjvb_5urshUKna1A/exec", DATE = "2026-12-20", KEY = "news-vote-" + DATE;
+  var saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+
+  function paint(box, v) {
+    box.querySelectorAll("button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.v === v));
+    });
+  }
+  function send(box, v) {
+    var q = new URLSearchParams({
+      aid: box.dataset.aid, v: v, d: DATE,
+      src: box.dataset.src, cat: box.dataset.cat, sl: box.dataset.slot
+    });
+    var url = URL_ + (URL_.indexOf("?") < 0 ? "?" : "&") + q.toString();
+    try { fetch(url, {mode: "no-cors", keepalive: true}); }
+    catch (e) { new Image().src = url; }
+  }
+
+  document.querySelectorAll(".vote").forEach(function (box) {
+    if (saved[box.dataset.aid]) paint(box, saved[box.dataset.aid]);
+    box.querySelectorAll("button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var v = b.dataset.v;
+        paint(box, v);
+        saved[box.dataset.aid] = v;
+        try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+        send(box, v);
+      });
+    });
+  });
+})();
+</script>
+<footer><a href="https://joonwonchoi.github.io/daily-news/">지난 뉴스 모아보기</a></footer>
+</body></html>
