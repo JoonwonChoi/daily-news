@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12/25(금) 뉴스</title>
+<style>
+:root { color-scheme: light dark;
+  --bg:#fbfbfa; --fg:#1a1a1a; --muted:#6b6b6b; --line:#e4e4e1; --card:#fff; --link:#1a56c4; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#141414; --fg:#ededed; --muted:#9a9a9a; --line:#2c2c2c; --card:#1c1c1c; --link:#7fa8ff; } }
+* { box-sizing:border-box; }
+body { margin:0; padding:20px 16px 48px; background:var(--bg); color:var(--fg);
+  font:16px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  max-width:680px; margin-inline:auto; word-break:keep-all; }
+h1 { font-size:22px; margin:0 0 4px; letter-spacing:-.02em; }
+.meta { color:var(--muted); font-size:14px; margin:0 0 24px; }
+article { background:var(--card); border:1px solid var(--line); border-radius:12px;
+  padding:16px 18px; margin-bottom:14px; }
+h2 { font-size:17px; margin:0 0 6px; letter-spacing:-.01em; }
+.tag { display:inline-block; font-size:12px; color:var(--muted);
+  border:1px solid var(--line); border-radius:999px; padding:1px 9px; margin:0 0 10px; }
+p { margin:0 0 10px; }
+.gist { background:color-mix(in srgb, var(--link) 6%, transparent);
+  border-radius:9px; padding:11px 14px 11px 12px; margin:0 0 14px; }
+.gist ul { list-style:none; margin:0; padding:0; }
+.gist li { position:relative; padding-left:13px; margin:4px 0; font-size:15px; }
+.gist li::before { content:"·"; position:absolute; left:3px; color:var(--muted); }
+.bit { margin:0 0 12px; }
+.bit b { letter-spacing:-.01em; }
+.terms { border-top:1px dashed var(--line); margin-top:14px; padding-top:11px; }
+.terms p { font-size:14px; color:var(--muted); margin:0 0 7px; }
+.terms b { color:var(--fg); }
+.src { font-size:14px; margin:0; }
+a { color:var(--link); }
+b { font-weight:650; }
+.vote { display:flex; gap:8px; margin:12px 0 0; }
+.vote button { flex:0 0 auto; font:inherit; font-size:15px; line-height:1;
+  padding:7px 14px; border:1px solid var(--line); border-radius:999px;
+  background:transparent; color:var(--muted); cursor:pointer; }
+.vote button:active { transform:scale(.96); }
+.vote button[aria-pressed="true"] { border-color:var(--link); color:var(--link);
+  background:color-mix(in srgb, var(--link) 10%, transparent); font-weight:650; }
+.briefs { margin:0 0 30px; }
+.briefs h3 { font-size:13px; color:var(--muted); font-weight:650; margin:18px 0 2px;
+  padding-bottom:5px; border-bottom:1px solid var(--line); }
+.brief { padding:10px 0; border-bottom:1px solid var(--line); }
+.brief b { display:block; font-size:16px; letter-spacing:-.01em; margin-bottom:2px; }
+.brief p { font-size:15px; margin:0; }
+.brief .src { font-size:13px; margin-top:3px; }
+.brief .src a { color:var(--muted); }
+.part { font-size:15px; margin:0 0 10px; letter-spacing:-.01em; }
+footer { color:var(--muted); font-size:13px; margin-top:28px; text-align:center; }
+</style>
+</head>
+<body>
+<h1>12/25(금) 뉴스</h1>
+<p class="meta">단신 20건, 국내 6건, 해외 2건</p>
+<section class="briefs">
+<h2 class="part">오늘의 단신</h2>
+<h3>정치</h3>
+<div class="brief"><b>이재명 대통령 국정 지지율 36%, NBS 기준 취임 후 최저</b><p>24일 발표된 전국지표조사에서 긍정 평가는 2주 새 7%포인트 내린 36%, 부정 평가는 56%였습니다. 같은 조사에서 조희대 대법원장 탄핵을 기각해야 한다는 응답은 56%로 나타났습니다.</p><p class="src"><a href="https://www.donga.com/news/Politics/article/all/20261225/135265129/2" rel="noopener">동아일보</a>, <a href="https://www.hankyung.com/article/2026122405627" rel="noopener">한국경제</a></p></div>
+<div class="brief"><b>김민석 민주당 대표, 탄핵 철회론에 &quot;선 넘으면 경고&quot;</b><p>김 대표는 24일 당 공식 유튜브에서 조희대 대법원장 탄핵은 헌법재판소 절차로 풀어갈 문제라고 말했습니다. 여당 안에서는 대학생 집회를 두고 &quot;충격 그 자체&quot;라는 반응과 탄핵 철회 등 대책을 요구하는 목소리가 나왔습니다.</p><p class="src"><a href="https://www.donga.com/news/Politics/article/all/20261225/135265133/2" rel="noopener">동아일보</a>, <a href="https://www.khan.co.kr/article/202612242124015/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=politic_news" rel="noopener">경향신문</a>, <a href="https://www.hankyung.com/article/2026122413281" rel="noopener">한국경제</a></p></div>
+<div class="brief"><b>조희대 대법원장 탄핵심판, 29일 첫 변론준비기일</b><p>조 대법원장 측은 출석 가능성이 작다고 밝혔고 정식 변론 출석 여부는 정해지지 않았습니다. 국회 탄핵소추위원단은 노경필 법원행정처장의 국회 답변이 담긴 법제사법위원회 회의록을 헌법재판소에 증거로 내겠다고 25일 밝혔습니다.</p><p class="src"><a href="https://www.yna.co.kr/view/AKR20261224174200004" rel="noopener">연합뉴스</a>, <a href="https://www.mk.co.kr/news/society/12242695" rel="noopener">매일경제</a>, <a href="https://www.newsis.com/view/NISX20261225_0003923888" rel="noopener">뉴시스</a></p></div>
+<div class="brief"><b>탄핵소추 규탄 학생총회, 카이스트와 영남권 대학으로 확산</b><p>카이스트 학생들이 28일 비상학생총회를 열고, 대구와 경북권 대학 6곳도 28일부터 사흘간 학생총회를 소집합니다. 중고등학생들은 27일 국회 앞에서 조희대 대법원장 탄핵에 반대하는 교복행진을 엽니다.</p><p class="src"><a href="https://www.chosun.com/national/regional/2026/12/25/JGN7LF3PHVC3JDOWRY5YZTGYIQ/" rel="noopener">조선일보</a>, <a href="https://www.yna.co.kr/view/AKR20261224141551053" rel="noopener">연합뉴스</a>, <a href="https://www.mt.co.kr/society/2026/12/25/2026122508532864079" rel="noopener">머니투데이</a></p></div>
+<div class="brief"><b>장동혁 국민의힘 대표, 탄핵 반대 도보행진 이틀째</b><p>장 대표는 25일 천안역에서 평택 진위역까지 40㎞가량을 청년들과 걷고 평택에서 시국선언을 합니다. 국민의힘은 충남 공주에서 국회까지 4박 5일 일정으로 조희대 대법원장 탄핵 기각을 촉구하는 행진을 하고 있습니다.</p><p class="src"><a href="https://www.newsis.com/view/NISX20261224_0003923650" rel="noopener">뉴시스</a>, <a href="https://www.yna.co.kr/view/AKR20261224170300001" rel="noopener">연합뉴스</a>, <a href="https://www.donga.com/news/Politics/article/all/20261224/135265062/2" rel="noopener">동아일보</a></p></div>
+<div class="brief"><b>이 대통령, 공공기관 이전 반발에 &quot;책임 있게 동참해야&quot;</b><p>이재명 대통령은 24일 수석보좌관회의에서 업무 독립성은 소재지에 따라 결정되지 않는다고 말했습니다. 한국은행은 의견 수렴이 충분하지 않았다고 반발했고, 정부는 이전 기관이 1곳에 그친 제주를 위해 발전 TF를 꾸리기로 했습니다.</p><p class="src"><a href="https://www.donga.com/news/Economy/article/all/20261225/135265135/2" rel="noopener">동아일보</a>, <a href="https://www.khan.co.kr/article/202612242033035/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news" rel="noopener">경향신문</a>, <a href="https://www.yna.co.kr/view/AKR20261224158051001" rel="noopener">연합뉴스</a></p></div>
+<div class="brief"><b>이 대통령, 대미 현안 점검회의 주재</b><p>이재명 대통령은 24일 외교안보와 경제통상 부처를 모아 미국의 안보와 통상 연계 압박에 대한 대응을 논의했습니다. 임웅순 외교부 장관은 마코 루비오 미국 국무장관과 통화에서 대미 무역흑자가 불공정 무역관행 때문이 아니라고 말했습니다.</p><p class="src"><a href="https://www.yna.co.kr/view/AKR20261224163600001" rel="noopener">연합뉴스</a>, <a href="https://www.khan.co.kr/article/202612241805011/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=politic_news" rel="noopener">경향신문</a>, <a href="https://www.donga.com/news/Politics/article/all/20261225/135264915/2" rel="noopener">동아일보</a></p></div>
+<div class="brief"><b>법원, 배현진 의원 당원권 정지 1년 징계 무효 판결</b><p>서울남부지법은 24일 배 의원의 행위가 당 윤리규칙 위반에 해당한다고 보면서도 징계가 과중하다고 판단했습니다. 배 의원은 장동혁 국민의힘 대표의 사퇴를 요구했고, 장 대표는 징계 절차에 하자가 없다는 판결이라고 반박했습니다.</p><p class="src"><a href="https://www.donga.com/news/Politics/article/all/20261225/135265137/2" rel="noopener">동아일보</a>, <a href="https://www.khan.co.kr/article/202612242122025/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=politic_news" rel="noopener">경향신문</a>, <a href="https://www.yna.co.kr/view/AKR20261224130751001" rel="noopener">연합뉴스</a></p></div>
+<div class="brief"><b>일몰법안 8건 연내 처리 불투명, 여야 책임 공방</b><p>민주당은 국민의힘의 필리버스터 방침을 비판하며 29일 본회의에서 일몰법안 처리에 동참하라고 촉구했습니다. 국민의힘은 민주당과 조정식 국회의장에게 책임이 있다고 맞섰습니다.</p><p class="src"><a href="https://www.donga.com/news/Politics/article/all/20261225/135264873/2" rel="noopener">동아일보</a>, <a href="https://www.newsis.com/view/NISX20261224_0003923417" rel="noopener">뉴시스</a></p></div>
+<h3>사회</h3>
+<div class="brief"><b>진도 동거차도 해상서 선박 충돌, 벙커C유 유출</b><p>25일 오전 4시 20분께 케미컬운반선과 석유제품운반선이 충돌했고 인명피해는 없는 것으로 알려졌습니다. 이재명 대통령은 가용 자원을 총동원해 해양오염 확산을 막으라고 지시했습니다.</p><p class="src"><a href="https://www.yna.co.kr/view/AKR20261225008651054" rel="noopener">연합뉴스</a>, <a href="https://www.newsis.com/view/NISX20261225_0003923884" rel="noopener">뉴시스</a>, <a href="https://www.mt.co.kr/politics/2026/12/25/2026122508273891493" rel="noopener">머니투데이</a></p></div>
+<div class="brief"><b>내란 가담 혐의 김명수 전 합참의장 1심 무죄</b><p>서울중앙지법은 24일 김 전 의장이 계엄 선포를 미리 예견하지 못했고 국헌 문란의 목적을 인정하기에 부족하다고 판단했습니다. 함께 기소된 정진팔 전 합참차장 등도 모두 무죄를 선고받았습니다.</p><p class="src"><a href="https://www.donga.com/news/Society/article/all/20261224/135265145/2" rel="noopener">동아일보</a></p></div>
+<div class="brief"><b>윤석열 전 대통령 &#x27;명태균 무상 여론조사&#x27; 무죄 확정</b><p>대법원 2부는 24일 김건희 특검의 상고를 기각하고 무죄를 선고한 원심을 확정했습니다. 여론조사 결과를 전달받은 것만으로는 불법 정치자금 기부로 볼 수 없다는 판단입니다.</p><p class="src"><a href="https://www.donga.com/news/Society/article/all/20261224/135265143/2" rel="noopener">동아일보</a></p></div>
+<div class="brief"><b>은행연합회 시스템 해킹, 대출모집인 5만9000여 명 정보 유출</b><p>은행연합회는 24일 대출모집인 조회 시스템에 외부 침해가 있었다고 밝혔습니다. 서울대병원에서도 카드결제를 위탁받은 외부 업체가 해킹돼 환자 개인정보 일부가 유출됐습니다.</p><p class="src"><a href="https://www.donga.com/news/Economy/article/all/20261224/135264945/2" rel="noopener">동아일보</a>, <a href="https://www.yna.co.kr/view/AKR20261224170700002" rel="noopener">연합뉴스</a></p></div>
+<h3>경제</h3>
+<div class="brief"><b>우수 대부업체 3곳, 5000억원대 대출채권 중복 담보</b><p>자사 대출채권을 여러 금융회사에 동시에 담보로 제공한 사실이 드러났습니다. 저축은행 등 금융회사들은 대부업체 대출을 사실상 중단했고 기존 대출의 만기 연장을 거부하는 분위기도 있습니다.</p><p class="src"><a href="https://www.khan.co.kr/article/202612250600051/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news" rel="noopener">경향신문</a></p></div>
+<div class="brief"><b>프랜차이즈 가맹점 3% 늘었지만 직원은 7% 넘게 감소</b><p>국가데이터처가 24일 발표한 지난해 통계에서 가맹점당 평균 종사자는 2.9명으로, 통계 작성 이래 처음 3명을 밑돌았습니다. 소형 매장 중심 출점과 무인화 확산이 영향을 준 것으로 분석됩니다.</p><p class="src"><a href="https://www.khan.co.kr/article/202612242036035/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news" rel="noopener">경향신문</a></p></div>
+<h3>세계</h3>
+<div class="brief"><b>우크라이나와 러시아, 성탄 휴전 첫날 서로 위반 주장</b><p>세 차례 예정된 휴전 가운데 첫 번째로, 볼로디미르 젤렌스키 우크라이나 대통령은 대부분 전선이 조용하다고 말했습니다. 러시아는 휴전을 연장하자는 우크라이나의 요청을 거부했습니다.</p><p class="src"><a href="https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins" rel="noopener">SCMP</a>, <a href="https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&amp;at_campaign=rss" rel="noopener">BBC</a>, <a href="https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html" rel="noopener">뉴욕타임스</a></p></div>
+<div class="brief"><b>파키스탄 북서부 장례식장서 자살폭탄 테러</b><p>사망자는 매체에 따라 최소 19명에서 27명으로 전해졌습니다. 배후를 자처한 단체는 아직 없습니다.</p><p class="src"><a href="https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html" rel="noopener">뉴욕타임스</a>, <a href="https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&amp;at_campaign=rss" rel="noopener">BBC</a>, <a href="https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan" rel="noopener">NPR</a></p></div>
+<div class="brief"><b>미국 민주당, 트럼프 대통령의 쿠바 군사작전 검토에 반대</b><p>상원 군사위원장에 취임할 잭 리드 민주당 상원의원은 24일(현지시간) 쿠바로부터 임박한 위협이 없다고 말했습니다. 하원 외교위원장에 취임할 그레고리 믹스 의원도 불법적이고 불필요한 작전이라고 비판했습니다.</p><p class="src"><a href="https://www.mt.co.kr/world/2026/12/25/2026122508174813688" rel="noopener">머니투데이</a>, <a href="https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html" rel="noopener">뉴욕타임스</a></p></div>
+<div class="brief"><b>미국 성탄 전야 겨울폭풍, 항공편 대규모 지연</b><p>북동부에는 폭우가, 중서부에는 눈보라에 가까운 날씨가 닥쳐 항공편 지연이 이어졌습니다. 미국과 캐나다 해안 지역에는 홍수 경보가 내려졌습니다.</p><p class="src"><a href="https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us" rel="noopener">The Guardian</a>, <a href="https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&amp;at_campaign=rss" rel="noopener">BBC</a>, <a href="https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss" rel="noopener">알자지라</a></p></div>
+<div class="brief"><b>네덜란드 법원, 메타 스마트안경 판매 금지 명령</b><p>법원은 카메라가 달린 스마트안경이 대규모 사생활 침해로 이어질 수 있다고 판단했습니다. 메타는 판단에 동의하지 않는다며 항소하겠다고 밝혔습니다.</p><p class="src"><a href="https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns" rel="noopener">The Guardian</a>, <a href="https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&amp;at_campaign=rss" rel="noopener">BBC</a>, <a href="https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears" rel="noopener">SCMP</a></p></div>
+</section>
+<h2 class="part">깊이 읽기</h2>
+<article id="1a4b29de">
+<h2>1. 미국, 전작권 전환 협상서 증원전력 축소 요구</h2>
+<p class="tag">국내 · 외교안보</p>
+<div class="gist"><ul>
+<li>미국이 한반도 유사시 증원전력 축소와 주한미군의 영공·기지 운용 범위 확대를 요구한 것으로 알려졌습니다.</li>
+<li>현행 작전계획에는 유사시 90일 안에 미군 60만여명을 단계적으로 보내는 계획이 담긴 것으로 알려졌습니다.</li>
+<li>내년 2월 열릴 것으로 전망되는 한미 안보협의회(SCM)에서 전환 목표연도를 도출하면 작전계획 수정 방향이 결정될 가능성이 있습니다.</li>
+</ul></div>
+<p class="bit"><b>🧭 지금 어디까지 왔나:</b> 24일 정부 소식통에 따르면 한미 군 당국은 전작권 전환에 따른 연합작전계획 수정을 검토해 왔습니다. 내년 2월 열릴 것으로 전망되는 SCM에서 전환 목표연도를 도출하면 한미 전략기획지침(SPG)의 수정 방향이 결정될 가능성이 있습니다. 작전계획을 고치려면 양국 국방장관의 SPG 승인을 거친 뒤 양국 합참의장 차원의 전략기획지시(SPD) 합의를 거쳐야 합니다.</p>
+<p class="bit"><b>🏛️ 왜 작전계획을 고치나:</b> 현행 작계 5022는 미군 사령관 중심의 한미연합군사령부 체제를 기반으로 만들어졌습니다. 전작권이 전환되면 연합군사령부의 지휘 구조가 바뀌기 때문에 작전계획 수정은 불가피합니다. 미국의 요구는 방위 부담을 줄이겠다는 도널드 트럼프 행정부의 기조와 맞닿아 있습니다.</p>
+<p class="bit"><b>🪖 60만여명은 현실적이지 않다:</b> 군 소식통에 따르면 미군은 최근 증원전력 축소 의견을 전달하면서 60만여명 규모가 현실적이지 않다는 입장을 밝혔습니다. 미국 측은 미군이 비무장지대(DMZ) 이남 방어에 집중하고 DMZ 이북 지상 작전은 한국군이 주도하는 방안을 제시한 것으로 전해졌습니다.</p>
+<p class="bit"><b>✈️ 영공 통과 권한도 넓혀 달라:</b> 미국은 인도·태평양 지역에서 미군의 기동성을 높이기 위해 주한미군의 접근·주둔·영공 통과(ABO) 권한을 넓혀 달라고 요구한 것으로 알려졌습니다. 미국은 올해 이란 전쟁에서 스페인 등 일부 동맹국이 영공 통과와 기지 사용을 불허해 군사작전에 제약을 받았습니다. ABO 권한을 폭넓게 인정하면 주한미군이 한국군의 승인 없이 대중국 군사조치를 할 수도 있습니다.</p>
+<p class="bit"><b>⚠️ 분쟁에 휘말릴 수 있다는 우려:</b> 신범철 전 국방부 차관은 전략적 유연성 문제는 전작권 전환과 별개 사안이라며, 한국 의사와 무관하게 역내 분쟁에 휘말리지 않도록 한 2006년 한미 합의의 취지를 미국에 분명히 해야 한다고 말했습니다. 김정섭 세종연구소장은 미군의 군사적 자유를 완전히 보장해 주는 협상은 피해야 한다고 말했습니다.</p>
+<div class="terms">
+<p><b>전시작전통제권(전작권)</b> 전쟁이 났을 때 군대의 작전을 지휘하고 통제하는 권한입니다.</p>
+<p><b>전략적 유연성</b> 특정 지역에 주둔한 군대를 그 지역 밖의 다른 분쟁에도 옮겨 쓸 수 있게 하는 운용 방식입니다.</p>
+</div>
+<p class="src"><a href="https://www.khan.co.kr/article/202612242113005/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=politic_news" rel="noopener">경향신문</a></p>
+<div class="vote" data-aid="1a4b29de" data-src="경향신문" data-cat="외교안보" data-slot="domestic"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<article id="05224e34">
+<h2>2. 석유 최고가격 14차도 동결, 정부 단계적 정상화 검토</h2>
+<p class="tag">국내 · 제도</p>
+<div class="gist"><ul>
+<li>정유사의 주유소 공급가는 리터당 보통휘발유 1724원, 경유 1713원, 등유 1320원으로 유지됩니다.</li>
+<li>산업통상부는 연말까지 시장 상황을 점검해 최고가격제의 단계적 정상화를 검토하겠다고 밝혔습니다.</li>
+<li>최고가격제 도입에 따른 정유사 3분기 손실보전액은 1조78억원으로 확정됐습니다.</li>
+</ul></div>
+<p class="bit"><b>⛽ 25일 0시부터 2주간 그대로:</b> 산업통상부는 24일 14차 최고가격을 기존 13차 최고가격으로 동결한다고 발표했습니다. 14차 최고가격은 25일 0시부터 2주간 적용됩니다.</p>
+<p class="bit"><b>🛢️ 유가는 90달러대에 머물렀다:</b> 산업부는 동결 근거로 국제유가 안정을 꼽았습니다. 호르무즈해협 인근 선박 피격 등 중동 지역 긴장이 계속되고 있지만, 국제유가는 13차 최고가격 결정 시기인 12월 초와 비슷한 90달러대를 유지하고 있다고 밝혔습니다.</p>
+<p class="bit"><b>🔓 휘발유부터 풀 가능성:</b> 산업부는 국제 휘발유 가격 안정세가 유지된다면 연말까지 시장 상황을 점검해 단계적 정상화를 검토하겠다고 알렸습니다. 내년 초엔 정상화 조치에 나설 수 있다는 뜻으로 풀이됩니다. 업계에선 휘발유부터 최고가격제를 종료하고 경유는 가격 통제를 유지하는 방안이 유력하다고 봅니다.</p>
+<p class="bit"><b>💸 정유사 보전액 1조78억원:</b> 3분기 정산액은 지난 7월 1일부터 9월 30일까지 발생한 손실분이 대상이며, 2분기 손실보전액(1조674억원)과 비슷한 수준입니다. 산업부는 연내에 각 석유정제업자에게 지급하겠다고 밝혔습니다. 성과급, 브랜드 사용료, 광고선전비처럼 최고가격제와 직접 관련이 없는 비용은 원가에서 제외했습니다.</p>
+<div class="terms">
+<p><b>석유 최고가격제</b> 정부가 석유제품 가격의 상한을 정해 그보다 비싸게 팔지 못하게 하는 제도입니다.</p>
+</div>
+<p class="src"><a href="https://www.khan.co.kr/article/202612242036015/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news" rel="noopener">경향신문</a></p>
+<div class="vote" data-aid="05224e34" data-src="경향신문" data-cat="제도" data-slot="domestic"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<article id="1577943d">
+<h2>3. 서울 아파트값 4주 연속 하락, 송파 0.73% 내려</h2>
+<p class="tag">국내 · 시장</p>
+<div class="gist"><ul>
+<li>12월 셋째 주 서울 아파트 매매가격은 전주 대비 0.11% 내려 3주 연속 하락 폭이 커졌습니다.</li>
+<li>양천·영등포구도 내림세로 돌아서 아파트값이 떨어진 자치구가 전주 10곳에서 12곳으로 늘었습니다.</li>
+<li>서울 아파트 전셋값은 98주 연속 올랐습니다.</li>
+</ul></div>
+<p class="bit"><b>📉 송파가 가장 많이 빠졌다:</b> 한국부동산원이 24일 발표한 12월 셋째 주(21일 기준) 주간 아파트 가격 동향입니다. 송파구는 잠실·신천동 대단지 위주로 0.73% 떨어져 서울에서 하락 폭이 가장 컸습니다. 강남 3구와 성동·용산구 등 한강벨트 지역의 하락세도 이어졌습니다.</p>
+<p class="bit"><b>⚖️ 살 사람과 팔 사람이 비슷해졌다:</b> 12월 셋째 주 서울 아파트 매매수급지수는 100.8로 수요와 공급이 일치하는 기준선인 100에 근접했습니다. 지난해 9월 셋째 주(100.8) 이후 가장 낮은 수준입니다. 이 지수는 지난 8월 113.9까지 올랐다가 이후 하락세를 보이고 있습니다.</p>
+<p class="bit"><b>🏘️ 강남권은 86.3까지 내려갔다:</b> 강남 3구와 강동구를 아우르는 동남권의 매매수급지수는 12월 셋째 주 86.3까지 떨어졌습니다. 양도소득세 장기보유특별공제가 실거주 중심으로 개편되고 공제 한도가 신설되면서 강남권 재건축 아파트를 보유한 비거주자들이 매도 시점을 앞당긴 영향으로 풀이됩니다. 동북권과 서남권은 각각 106.0과 106.5로 다소 높았습니다.</p>
+<p class="bit"><b>🔑 전세는 여전히 모자란다:</b> 서울 아파트 전세수급지수는 올해 7월 넷째 주 128.1까지 올랐다가 12월 셋째 주 110.6까지 낮아졌습니다. 다만 서울 전 권역 지수가 100을 초과해 여전히 수요가 공급을 넘어서는 상황입니다.</p>
+<div class="terms">
+<p><b>매매수급지수</b> 집을 사려는 사람과 팔려는 사람의 비중을 점수로 나타낸 지표입니다. 100보다 높으면 사려는 사람이 더 많다는 뜻입니다.</p>
+<p><b>장기보유특별공제</b> 부동산을 오래 보유한 뒤 팔 때 양도차익의 일정 비율을 세금 계산에서 빼 주는 제도입니다.</p>
+</div>
+<p class="src"><a href="https://www.donga.com/news/Economy/article/all/20261224/135264949/2" rel="noopener">동아일보</a> · <a href="https://www.yna.co.kr/view/AKR20261224133300003" rel="noopener">연합뉴스</a> · <a href="https://www.khan.co.kr/article/202612250723001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news" rel="noopener">경향신문</a> · <a href="https://www.newsis.com/view/NISX20261224_0003923098" rel="noopener">뉴시스</a></p>
+<div class="vote" data-aid="1577943d" data-src="동아일보" data-cat="시장" data-slot="domestic"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<article id="19f7fd3b">
+<h2>4. 하이브리드 개소세 감면 31일 종료, 전기차 혜택도 축소</h2>
+<p class="tag">국내 · 제도</p>
+<div class="gist"><ul>
+<li>하이브리드차 개별소비세 감면(최대 70만원)은 31일 공장 반출분을 끝으로 2009년 도입 이후 처음으로 종료됩니다.</li>
+<li>전기차 개소세 감면 한도는 올해 300만원에서 내년 200만원으로 낮아집니다.</li>
+<li>전기차 취득세 감면 축소안은 본회의에서 처리되지 못해 새해 등록 차량이 감면을 받지 못하는 공백이 생길 수 있습니다.</li>
+</ul></div>
+<p class="bit"><b>🚗 계약일이 아니라 반출일 기준:</b> 지난 2일 국회 본회의를 통과한 조세특례제한법 개정안에 하이브리드 감면 연장은 담기지 않았습니다. 개소세에 연동되는 교육세와 부가가치세까지 합하면 대당 약 100만원을 더 내야 합니다. 기준이 공장 반출일이어서 이달 계약했더라도 출고가 해를 넘기면 혜택을 받지 못합니다.</p>
+<p class="bit"><b>🔋 전기차 혜택 569만원에서 376만원:</b> 전기차 개소세 감면 한도는 내년 200만원, 2028년 100만원으로 낮아진 뒤 2029년 사라집니다. 각 감면을 법정 한도까지 모두 받는 경우 전기차 한 대당 세제 혜택은 올해 569만원에서 내년 376만원, 2028년 213만원으로 줄어듭니다.</p>
+<p class="bit"><b>🏛️ 취득세는 29일 본회의에 달렸다:</b> 국회 행정안전위원회는 지난 21일 취득세 감면 한도를 140만원에서 내년 90만원으로 낮추는 지방세특례제한법 개정안을 의결했습니다. 개정안은 23일 본회의에 오를 예정이었지만 여야 대치로 본회의가 자동 산회하면서 처리되지 못했습니다. 현행 전기차 취득세 감면은 31일로 일몰됩니다. 여야는 29일 본회의를 다시 열 예정이지만 처리 여부는 불투명합니다.</p>
+<p class="bit"><b>💸 보조금 예산은 늘지만 대수가 더 는다:</b> 정부는 지난 22일 내놓은 &#x27;2027년 경제정책방향&#x27;에서 전기차 구매보조금 예산을 1조7000억원에서 2조1000억원으로 늘린다고 밝혔습니다. 보조금을 받을 수 있는 차는 30만대에서 43만대로 늘어납니다. 국비를 전액 주는 차값 기준은 5300만원 미만에서 5000만원 미만으로 낮아질 예정입니다.</p>
+<p class="bit"><b>🏭 지원이 구매에서 생산으로 옮겨간다:</b> 국회는 지난 2일 국산 전기차를 국내생산세액공제 대상에 넣었습니다. 공제액 등 세부 기준은 내년 1월에 나옵니다. 한 업계 관계자는 생산 세액공제 혜택이 소비자 가격 인하로 이어진다는 보장은 없다고 말했습니다.</p>
+<div class="terms">
+<p><b>개별소비세(개소세)</b> 자동차처럼 특정 물품을 살 때 붙는 세금입니다.</p>
+<p><b>일몰</b> 법에 정해 둔 기한이 지나 제도의 효력이 자동으로 끝나는 것을 말합니다.</p>
+<p><b>세액공제</b> 내야 할 세금에서 일정 금액을 직접 빼 주는 제도입니다.</p>
+</div>
+<p class="src"><a href="https://www.khan.co.kr/article/202612250600001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=politic_news" rel="noopener">경향신문</a></p>
+<div class="vote" data-aid="19f7fd3b" data-src="경향신문" data-cat="제도" data-slot="domestic"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<article id="728bf190">
+<h2>5. 달러지수 올해 7.9% 상승, 2022년 이후 최대 눈앞</h2>
+<p class="tag">국내 · 거시</p>
+<div class="gist"><ul>
+<li>달러지수가 이 수준에서 올해를 마치면 8.3% 오른 2022년 이후 연간 최고 상승률을 기록합니다.</li>
+<li>금융시장은 연방준비제도(연준)가 내년 1월 금리를 올릴 확률을 85%로 보고 있습니다.</li>
+<li>원달러 환율은 24일 주간거래 종가 기준으로 작년 말보다 7.8% 내렸습니다.</li>
+</ul></div>
+<p class="bit"><b>💵 긴축 기대가 달러를 떠받쳤다:</b> 주요 6개국 통화 대비 달러 가치를 나타내는 달러지수(DXY)는 24일(현지시간) 종가 기준 올해 7.9% 상승했습니다. 미국의 긴축 기대와 인공지능(AI) 투자, 견조한 경제 성장이 달러를 떠받쳤습니다.</p>
+<p class="bit"><b>🇰🇷 원화는 달러보다 강했다:</b> 주요 10개국(G10) 통화 이외에는 원화 강세가 두드러졌습니다. 원달러 환율이 작년 말보다 7.8% 내려, 달러 대비 원화가 7.8% 오른 것입니다.</p>
+<p class="bit"><b>🌍 유로는 2015년 이후 최대 하락:</b> G10 통화 가운데 올해 달러 대비 오른 통화는 노르웨이 크로네(1.8%)가 유일합니다. 유로는 달러 대비 8.8% 내려 2015년 이후 가장 큰 연간 하락률을 기록할 전망입니다. 엔화는 3.2%, 파운드화는 5.0% 각각 떨어졌습니다.</p>
+<p class="bit"><b>🇨🇳 위안화는 휴전 연장 뒤 올랐다:</b> 중국 위안화는 미중이 23일 무역 휴전을 6개월 연장하기로 합의한 뒤 0.42% 오른 달러당 6.682위안을 나타냈습니다. 작년 말과 비교하면 위안화는 달러 대비 4.6% 상승했습니다.</p>
+<p class="bit"><b>🔭 더 오를 여지는 제한적:</b> 외환거래 플랫폼 LMAX그룹의 애널리스트들은 연준의 매파 성향이 대부분 반영돼 달러의 추가 상승은 갈수록 제한적으로 보인다고 진단했습니다. 스코샤뱅크 애널리스트들은 시장이 AI 관련 심리와 지정학적 전개, 인플레이션 위험에 대한 중앙은행의 대응을 주시하고 있다고 말했습니다.</p>
+<div class="terms">
+<p><b>달러지수</b> 주요 통화들과 견주어 달러 가치가 얼마나 높은지를 나타내는 지표입니다.</p>
+<p><b>매파</b> 물가를 잡기 위해 금리를 올리는 쪽을 선호하는 성향을 말합니다.</p>
+</div>
+<p class="src"><a href="https://www.yna.co.kr/view/AKR20261225016900009" rel="noopener">연합뉴스</a></p>
+<div class="vote" data-aid="728bf190" data-src="연합뉴스" data-cat="거시" data-slot="domestic"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<article id="c83f9011">
+<h2>6. 골드만삭스, 티맵모빌리티 경영권 약 6000억원에 인수</h2>
+<p class="tag">국내 · 기업</p>
+<div class="gist"><ul>
+<li>티맵모빌리티 지분 구조는 골드만삭스 81.5%, SK스퀘어 10%, KB국민은행 7.1% 등으로 재편됩니다.</li>
+<li>지분 100% 기준 기업가치는 약 7300억원입니다.</li>
+<li>기존 최대주주였던 SK스퀘어는 2대 주주로 남아 전략적 협업을 이어갈 예정입니다.</li>
+</ul></div>
+<p class="bit"><b>🔁 두 단계를 거쳐 주인이 바뀐다:</b> 티맵모빌리티는 25일 최대주주가 골드만삭스로 변경될 예정이라고 밝혔습니다. SK스퀘어가 먼저 재무적투자자인 어펄마캐피탈과 이스트브릿지파트너스가 보유한 지분 21.7% 전량을 매입해 지분 91.5%를 확보합니다. 이후 골드만삭스가 이 가운데 81.5%를 인수해 경영권을 확보하는 구조입니다.</p>
+<p class="bit"><b>🚘 해외 완성차와 손잡는다:</b> 티맵모빌리티는 해외 완성차 업체와의 협력을 강화하고 이를 기반으로 &#x27;TMAP 오토&#x27;의 글로벌 사업 확대를 추진할 계획입니다. AIDV(인공지능차량) 시대의 차세대 내비게이션 개발에도 힘쓸 예정입니다.</p>
+<p class="bit"><b>🔒 이동 데이터는 국내법대로 관리:</b> 최대주주가 바뀐 뒤에도 티맵모빌리티는 국내 법인으로서 국내 관련 법령에 따라 개인정보와 이동 데이터를 관리할 계획입니다. SK스퀘어 관계자는 2대 주주로서 AI·데이터 사업 확대에 적극적으로 협력하겠다고 말했습니다.</p>
+<div class="terms">
+<p><b>재무적투자자(FI)</b> 경영에 참여하기보다 투자 수익을 얻으려고 회사 지분을 사는 투자자입니다.</p>
+</div>
+<p class="src"><a href="https://www.mt.co.kr/tech/2026/12/25/2026122508064136947" rel="noopener">머니투데이</a></p>
+<div class="vote" data-aid="c83f9011" data-src="머니투데이" data-cat="기업" data-slot="domestic"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<article id="a6231a97">
+<h2>7. 트럼프, AI 반도체 대중 수출 통제 법안 서명 방침</h2>
+<p class="tag">해외 · 산업</p>
+<div class="gist"><ul>
+<li>트럼프 대통령은 NBC 뉴스 전화 인터뷰에서 많은 문제를 일으킬 수 있는 법안이지만 서명하겠다고 말했습니다.</li>
+<li>법안은 첨단 반도체 수출에 대한 권한을 의회에 주고, 밀수를 막기 위해 기업이 반도체를 추적하도록 하는 규제를 새로 부과합니다.</li>
+<li>중국은 주권과 안보, 발전 이익을 지키기 위해 단호한 조치를 취하겠다고 경고했습니다.</li>
+</ul></div>
+<p class="bit"><b>✍️ 거부권은 쓰지 않겠다:</b> 트럼프 대통령은 AI 반도체와 반도체 제조 장비 수출을 새로 제한하는 법안에 서명하겠다고 밝혔습니다. 이 법안은 의회에서 만장일치로 승인됐습니다. 일부 분석가는 이 법안이 중국은 물론 유럽연합(EU)과도 긴장을 키울 수 있다고 경고했습니다.</p>
+<p class="bit"><b>🌐 동맹국 장비 판매도 조인다:</b> 법안은 미국의 동맹국에도 반도체 제조 장비 판매를 더 제한하도록 요구합니다. 중국이 제3국을 통해 금지된 미국 제품에 접근할 수 있었다는 사실이 드러난 데 따른 것입니다. 주요 장비 공급사가 있는 네덜란드와 일본 같은 동맹국도 영향을 받습니다.</p>
+<p class="bit"><b>🇪🇺 EU는 모든 선택지를 열어 뒀다:</b> EU는 기술 유출을 막는다는 미국의 목표에는 공감하지만 미국의 방식은 동반자 사이에 적절하지 않다는 입장입니다. 올로프 길 EU 집행위원회 대변인은 회원국과 긴밀히 조율하고 미국과 협의하면서 모든 선택지를 열어 두고 있다고 말했습니다. 어떤 대응 조치를 취할지는 밝히지 않았습니다.</p>
+<p class="bit"><b>🤝 무역 휴전 연장 하루 뒤 나온 말:</b> 서명 방침은 미국과 중국이 무역 휴전을 6개월 더 연장하기로 합의한 지 하루 뒤에 나왔습니다. 주미 중국대사관은 미국이 무역과 기술 문제를 정치화하고 무기화하는 것을 멈춰야 한다는 기존 요구를 되풀이했습니다.</p>
+<div class="terms">
+<p><b>거부권</b> 의회가 통과시킨 법안을 대통령이 받아들이지 않고 돌려보낼 수 있는 권한입니다.</p>
+<p><b>수출 통제</b> 안보 등을 이유로 특정 물품이나 기술을 다른 나라에 팔지 못하게 정부가 제한하는 조치입니다.</p>
+</div>
+<p class="src"><a href="https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military" rel="noopener">The Guardian</a> · <a href="https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures" rel="noopener">SCMP</a> · <a href="https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns" rel="noopener">NPR</a> · <a href="https://www.hani.co.kr/arti/international/international_general/1293635.html" rel="noopener">한겨레</a></p>
+<div class="vote" data-aid="a6231a97" data-src="The Guardian" data-cat="산업" data-slot="world"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<article id="fc78e581">
+<h2>8. 대법원, 최태원 SK 회장 이혼 재산분할 확정</h2>
+<p class="tag">해외 · 기업</p>
+<div class="gist"><ul>
+<li>BBC는 재벌 총수의 재산과 회사 지배권을 둘러싸고 9년간 이어진 법정 다툼이 끝났다고 보도했습니다.</li>
+<li>노소영 씨가 부부 재산의 3분의 1을 받을 자격이 있다고 본 7월 하급심 판결이 유지됐습니다.</li>
+<li>최 회장 측 변호인단은 대법원 판단을 존중하며 재산분할 의무를 성실히 이행하겠다고 밝혔습니다.</li>
+</ul></div>
+<p class="bit"><b>⚖️ 7월 판결이 그대로 확정됐다:</b> 최 회장이 보유한 회사 주식이 부부 공동 재산인지가 쟁점이었습니다. BBC는 현지 언론이 이 소송을 &#x27;세기의 이혼&#x27;으로 불렀다고 전했습니다.</p>
+<p class="bit"><b>💰 비자금은 부부 재산으로 보지 않았다:</b> 앞선 재판에서 법원은 노태우 전 대통령이 비자금에서 최 회장에게 돈을 건넸다고 판단했습니다. 그러나 대법원은 지난해 이 비자금이 불법으로 얻은 것이어서 부부 재산의 일부로 볼 수 없다며 그 판결을 뒤집었습니다.</p>
+<p class="bit"><b>🏢 최 회장 재산은 지주사 지분에 묶여 있다:</b> BBC는 최 회장 재산의 큰 부분이 그룹 지주사인 SK Inc 지분에 묶여 있다고 전했습니다. SK그룹은 엔비디아에 반도체를 공급하는 SK하이닉스를 운영합니다. 변호인단은 최 회장이 회사 경쟁력과 한국 경제의 새 성장 동력을 만드는 데 전력을 다하겠다고 밝혔습니다.</p>
+<div class="terms">
+<p><b>상고</b> 2심 판결에 불복해 대법원에 다시 판단해 달라고 요청하는 절차입니다.</p>
+<p><b>지주사</b> 다른 회사의 주식을 보유해 그 회사들을 지배하는 것을 주된 사업으로 하는 회사입니다.</p>
+</div>
+<p class="src"><a href="https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&amp;at_campaign=rss" rel="noopener">BBC</a></p>
+<div class="vote" data-aid="fc78e581" data-src="BBC" data-cat="기업" data-slot="world"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<script>
+(function () {
+  var URL_ = "https://script.google.com/macros/s/AKfycbyKHE-fDyJBgGaeqSsSNHXRN2mdZN3mt1lYrVJUdyvs2GzAuAvyZCQjvb_5urshUKna1A/exec", DATE = "2026-12-25", KEY = "news-vote-" + DATE;
+  var saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+
+  function paint(box, v) {
+    box.querySelectorAll("button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.v === v));
+    });
+  }
+  function send(box, v) {
+    var q = new URLSearchParams({
+      aid: box.dataset.aid, v: v, d: DATE,
+      src: box.dataset.src, cat: box.dataset.cat, sl: box.dataset.slot
+    });
+    var url = URL_ + (URL_.indexOf("?") < 0 ? "?" : "&") + q.toString();
+    try { fetch(url, {mode: "no-cors", keepalive: true}); }
+    catch (e) { new Image().src = url; }
+  }
+
+  document.querySelectorAll(".vote").forEach(function (box) {
+    if (saved[box.dataset.aid]) paint(box, saved[box.dataset.aid]);
+    box.querySelectorAll("button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var v = b.dataset.v;
+        paint(box, v);
+        saved[box.dataset.aid] = v;
+        try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+        send(box, v);
+      });
+    });
+  });
+})();
+</script>
+<footer><a href="https://joonwonchoi.github.io/daily-news/">지난 뉴스 모아보기</a></footer>
+</body></html>
