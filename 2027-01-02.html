@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1/2(토) 뉴스</title>
+<style>
+:root { color-scheme: light dark;
+  --bg:#fbfbfa; --fg:#1a1a1a; --muted:#6b6b6b; --line:#e4e4e1; --card:#fff; --link:#1a56c4; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#141414; --fg:#ededed; --muted:#9a9a9a; --line:#2c2c2c; --card:#1c1c1c; --link:#7fa8ff; } }
+* { box-sizing:border-box; }
+body { margin:0; padding:20px 16px 48px; background:var(--bg); color:var(--fg);
+  font:16px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  max-width:680px; margin-inline:auto; word-break:keep-all; }
+h1 { font-size:22px; margin:0 0 4px; letter-spacing:-.02em; }
+.meta { color:var(--muted); font-size:14px; margin:0 0 24px; }
+article { background:var(--card); border:1px solid var(--line); border-radius:12px;
+  padding:16px 18px; margin-bottom:14px; }
+h2 { font-size:17px; margin:0 0 6px; letter-spacing:-.01em; }
+.tag { display:inline-block; font-size:12px; color:var(--muted);
+  border:1px solid var(--line); border-radius:999px; padding:1px 9px; margin:0 0 10px; }
+p { margin:0 0 10px; }
+.gist { background:color-mix(in srgb, var(--link) 6%, transparent);
+  border-radius:9px; padding:11px 14px 11px 12px; margin:0 0 14px; }
+.gist ul { list-style:none; margin:0; padding:0; }
+.gist li { position:relative; padding-left:13px; margin:4px 0; font-size:15px; }
+.gist li::before { content:"·"; position:absolute; left:3px; color:var(--muted); }
+.bit { margin:0 0 12px; }
+.bit b { letter-spacing:-.01em; }
+.terms { border-top:1px dashed var(--line); margin-top:14px; padding-top:11px; }
+.terms p { font-size:14px; color:var(--muted); margin:0 0 7px; }
+.terms b { color:var(--fg); }
+.src { font-size:14px; margin:0; }
+a { color:var(--link); }
+b { font-weight:650; }
+.vote { display:flex; gap:8px; margin:12px 0 0; }
+.vote button { flex:0 0 auto; font:inherit; font-size:15px; line-height:1;
+  padding:7px 14px; border:1px solid var(--line); border-radius:999px;
+  background:transparent; color:var(--muted); cursor:pointer; }
+.vote button:active { transform:scale(.96); }
+.vote button[aria-pressed="true"] { border-color:var(--link); color:var(--link);
+  background:color-mix(in srgb, var(--link) 10%, transparent); font-weight:650; }
+.briefs { margin:0 0 30px; }
+.briefs h3 { font-size:13px; color:var(--muted); font-weight:650; margin:18px 0 2px;
+  padding-bottom:5px; border-bottom:1px solid var(--line); }
+.brief { padding:10px 0; border-bottom:1px solid var(--line); }
+.brief b { display:block; font-size:16px; letter-spacing:-.01em; margin-bottom:2px; }
+.brief p { font-size:15px; margin:0; }
+.brief .src { font-size:13px; margin-top:3px; }
+.brief .src a { color:var(--muted); }
+.part { font-size:15px; margin:0 0 10px; letter-spacing:-.01em; }
+footer { color:var(--muted); font-size:13px; margin-top:28px; text-align:center; }
+</style>
+</head>
+<body>
+<h1>1/2(토) 뉴스</h1>
+<p class="meta">단신 20건, 국내 6건, 해외 2건</p>
+<section class="briefs">
+<h2 class="part">오늘의 단신</h2>
+<h3>정치</h3>
+<div class="brief"><b>김민석 민주당 대표, 신년 인사서 조희대 탄핵 추진 재확인</b><p>김민석 더불어민주당 대표는 1일 조희대 대법원장 탄핵으로 민주주의와 헌정 질서를 바로 세우겠다고 말했습니다. 국민의힘은 전국을 돌며 탄핵 규탄 집회를 열 계획이고, 장동혁 대표는 2일 충북 규탄대회에 참석합니다.</p><p class="src"><a href="https://www.khan.co.kr/article/202701011031001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=politic_news" rel="noopener">경향신문</a>, <a href="https://www.yna.co.kr/view/AKR20270101046400001" rel="noopener">연합뉴스</a>, <a href="https://www.newsis.com/view/NISX20261231_0003931787" rel="noopener">뉴시스</a></p></div>
+<div class="brief"><b>이재명 대통령 지지율 35%, 조희대 탄핵 반대 59%</b><p>KBS와 엠브레인이 1일 내놓은 신년 여론조사에서 조희대 대법원장 탄핵 찬성은 33%였습니다. 한준호 행정안전부 장관 임명은 적절하지 않았다는 응답이 70%, 적절했다는 응답이 16%였습니다.</p><p class="src"><a href="https://www.khan.co.kr/article/202701011447001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=politic_news" rel="noopener">경향신문</a></p></div>
+<div class="brief"><b>대학생들, 탄핵소추 철회 없으면 8일 2차 총궐기 예고</b><p>전국 대학 총학생회 공동행동은 민주당과 이재명 대통령에게 늦어도 5일까지 입장을 밝히라고 요구했습니다. 전용기 민주당 최고위원은 결론은 헌법재판소 결정으로 내려져야 한다고 답했고, 학생총회는 7일까지 전국 17개 대학에서 이어집니다.</p><p class="src"><a href="https://www.khan.co.kr/article/202701011106001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=politic_news" rel="noopener">경향신문</a>, <a href="https://www.donga.com/news/Politics/article/all/20270101/135304532/2" rel="noopener">동아일보</a>, <a href="https://www.mk.co.kr/news/society/12247932" rel="noopener">매일경제</a></p></div>
+<div class="brief"><b>문재인 전 대통령, 김민석 대표에 당내 단결 주문</b><p>문재인 전 대통령은 1일 양산 평산마을을 찾은 김민석 더불어민주당 대표에게 거시경제 성과가 당내 분란에 묻혀 안타깝다고 말했습니다. 대학생들을 선동됐다고 규정하지 말라는 당부도 했고, 김 대표는 리더십을 발휘하겠다고 답했습니다.</p><p class="src"><a href="https://www.yna.co.kr/view/AKR20270101055851001" rel="noopener">연합뉴스</a>, <a href="https://www.khan.co.kr/article/202701011644001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=politic_news" rel="noopener">경향신문</a>, <a href="https://www.newsis.com/view/NISX20270101_0003932413" rel="noopener">뉴시스</a></p></div>
+<div class="brief"><b>장동혁 국민의힘 대표, 사퇴와 비대위 전환 요구 일축</b><p>장동혁 대표는 1일 8월까지 임기를 반드시 채우겠다며 한동훈, 배현진 의원의 징계 불복에도 끝까지 대응하겠다고 했습니다. 오세훈 서울시장은 서울시당 신년인사회에서 당의 통합과 화합을 주문했습니다.</p><p class="src"><a href="https://www.yna.co.kr/view/AKR20270101032751001" rel="noopener">연합뉴스</a>, <a href="https://www.khan.co.kr/article/202701011531001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=politic_news" rel="noopener">경향신문</a>, <a href="https://www.newsis.com/view/NISX20270101_0003932394" rel="noopener">뉴시스</a></p></div>
+<div class="brief"><b>차기 대선주자 적합도, 오세훈 서울시장 선두</b><p>중앙일보가 케이스탯리서치에 의뢰해 지난달 27일부터 29일까지 1002명을 조사한 결과입니다.</p><p class="src"><a href="https://www.khan.co.kr/article/202701011344001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=politic_news" rel="noopener">경향신문</a></p></div>
+<div class="brief"><b>행안부, 한준호 장관 영문 학력 표기 오류 사과</b><p>행정안전부 영문 홈페이지에 한준호 장관의 학력이 서울대 철학과로 잘못 표기됐습니다. 행안부는 프로필을 고치던 중 윤호중 전 장관의 학력과 경력이 남은 임시 파일이 노출됐다고 해명했습니다.</p><p class="src"><a href="https://www.donga.com/news/Society/article/all/20270101/135303560/1" rel="noopener">동아일보</a>, <a href="https://www.khan.co.kr/article/202701011757001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=politic_news" rel="noopener">경향신문</a>, <a href="https://www.newsis.com/view/NISX20270101_0003932398" rel="noopener">뉴시스</a></p></div>
+<div class="brief"><b>강신철 국방부 장관, KF-21 타고 새해 첫날 지휘비행</b><p>강 장관은 1일 전투기 8대의 호위를 받으며 한반도 상공을 비행하고 군사대비태세를 점검했습니다. 국방부 장관이 전투기를 타고 지휘비행을 한 것은 처음입니다.</p><p class="src"><a href="https://www.yna.co.kr/view/AKR20270101038751504" rel="noopener">연합뉴스</a>, <a href="https://www.khan.co.kr/article/202701011634001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=politic_news" rel="noopener">경향신문</a>, <a href="https://www.donga.com/news/People/article/all/20270101/135304287/2" rel="noopener">동아일보</a></p></div>
+<div class="brief"><b>김정은 북한 국무위원장, 새해 첫날 금수산태양궁전 참배</b><p>조선중앙통신이 2일 보도했으며, 공개된 사진에는 딸 주애와 부인 리설주 여사도 함께 있었습니다. 주애는 지난해에 이어 2년 연속 참배 대열 한가운데 섰습니다.</p><p class="src"><a href="https://www.khan.co.kr/article/202701020823001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=politic_news" rel="noopener">경향신문</a>, <a href="https://www.newsis.com/view/NISX20270102_0003932509" rel="noopener">뉴시스</a></p></div>
+<h3>사회</h3>
+<div class="brief"><b>선관위 특검 구속영장 18건 중 16건 기각</b><p>서울중앙지법은 지난해 12월 31일 허위 공문서 작성 등의 혐의를 받는 선관위 직원 2명의 영장을 기각했습니다. 법원은 증거 인멸이나 도망할 염려가 있다고 보기 어렵다고 했고, 특검은 증거 인멸 정황이 뚜렷하다고 주장했습니다.</p><p class="src"><a href="https://www.donga.com/news/Society/article/all/20270101/135304397/2" rel="noopener">동아일보</a></p></div>
+<div class="brief"><b>새해 첫 주말 한파 속 서해안과 전라권에 눈</b><p>2일 전국 대부분 지역에 강추위가 이어지고 충남 서해안과 전라권, 제주도를 중심으로 눈이 내립니다. 1일에는 서해 기상 악화로 인천과 섬을 오가는 14개 항로의 여객선 운항이 통제됐습니다.</p><p class="src"><a href="https://www.yna.co.kr/view/AKR20270102017700530" rel="noopener">연합뉴스</a>, <a href="https://www.khan.co.kr/article/202701011038001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news" rel="noopener">경향신문</a></p></div>
+<h3>경제</h3>
+<div class="brief"><b>최고가격제 해제 첫날, 서울 주유소 5곳 중 1곳 휘발유값 인하</b><p>1일 서울 노원구의 한 주유소는 보통휘발유 가격을 L당 1819원에서 1768원으로 51원 내렸습니다. 전국 주유소 휘발유 가격은 33주 연속 내려 L당 1천800원 선에 다가섰습니다.</p><p class="src"><a href="https://www.donga.com/news/Society/article/all/20270101/135304486/2" rel="noopener">동아일보</a>, <a href="https://www.yna.co.kr/view/AKR20270101064700003" rel="noopener">연합뉴스</a></p></div>
+<div class="brief"><b>테슬라, 모델3와 모델Y 가격 최대 170만원 인상</b><p>테슬라코리아는 1일부터 4개 트림의 판매 가격을 110만원에서 170만원 올렸습니다. 지난해 4월과 7월에 이어 다시 국내 판매 가격을 올린 것입니다.</p><p class="src"><a href="https://www.yna.co.kr/view/AKR20270101065500003" rel="noopener">연합뉴스</a>, <a href="https://www.donga.com/news/Economy/article/all/20270101/135302700/1" rel="noopener">동아일보</a>, <a href="https://www.hankyung.com/article/2027010153167" rel="noopener">한국경제</a></p></div>
+<div class="brief"><b>서울 아파트 전셋값, 98주 연속 상승 뒤 멈춰</b><p>한국부동산원이 지난달 31일 발표한 12월 넷째 주 주간 통계에서 나타났습니다. 전문가들은 상승세가 오래 이어진 데 따른 숨 고르기로 진단했고, 월세는 계속 오를 것이라는 전망이 나왔습니다.</p><p class="src"><a href="https://www.khan.co.kr/article/202701011621001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news" rel="noopener">경향신문</a></p></div>
+<div class="brief"><b>새해 지역사랑상품권 할인 최대 14%, 혜택알리미 자동신청 200개로</b><p>행정안전부가 1일 안내한 내용으로, 정부24 혜택알리미의 자동 신청 서비스는 19개에서 200개로 늘어납니다. 고향사랑기부금 세액공제율은 권역별로 차등 적용되고, 40세 미만의 첫 주택 취득세는 300만원 감면됩니다.</p><p class="src"><a href="https://www.khan.co.kr/article/202701011405001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news" rel="noopener">경향신문</a>, <a href="https://www.newsis.com/view/NISX20270101_0003932172" rel="noopener">뉴시스</a>, <a href="https://www.hankyung.com/article/2027010152851" rel="noopener">한국경제</a></p></div>
+<h3>세계</h3>
+<div class="brief"><b>미국, 쿠바 2차 공습 대비해 공격용 군사장비 배치</b><p>월스트리트저널이 1일 미 당국자들을 인용해 보도했으며, 도널드 트럼프 미국 대통령은 쿠바 지도부에 국영기업 민영화와 정치범 석방 등을 요구하고 있습니다. 쿠바 측은 공습받은 시설의 드론이 방어용이라고 밝혔습니다.</p><p class="src"><a href="https://www.mt.co.kr/world/2027/01/02/2027010207531549466" rel="noopener">머니투데이</a>, <a href="https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&amp;at_campaign=rss" rel="noopener">BBC</a>, <a href="https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says" rel="noopener">SCMP</a></p></div>
+<div class="brief"><b>미국 버지니아주도 사이버 비상사태 선포, 한 달 새 5개 주</b><p>애비게일 스팬버거 버지니아 주지사는 지난해 12월 31일 45일간 유효한 행정명령을 발동하고 최대 1200만 달러의 대응 예산을 쓸 수 있게 했습니다. 인공지능을 이용한 사이버 공격이 정부기관을 잇달아 겨냥한 데 따른 조치입니다.</p><p class="src"><a href="https://www.donga.com/news/Economy/article/all/20270101/135304302/2" rel="noopener">동아일보</a>, <a href="https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats" rel="noopener">The Guardian</a>, <a href="https://www.mk.co.kr/news/world/12247908" rel="noopener">매일경제</a></p></div>
+<div class="brief"><b>인도 카슈미르 눈사태로 최소 72명 사망</b><p>히말라야 구레즈 계곡에서 눈사태가 마을을 덮쳐 최소 10명이 실종됐습니다. 깊은 눈과 영하의 기온으로 구조가 늦어지고 있고, 주민들은 통신망과 도로가 끊겨 직접 생존자를 찾았다고 BBC에 말했습니다.</p><p class="src"><a href="https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir" rel="noopener">The Guardian</a>, <a href="https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&amp;at_campaign=rss" rel="noopener">BBC</a>, <a href="https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas" rel="noopener">NPR</a></p></div>
+<div class="brief"><b>이스라엘 공격으로 가자지구서 20명 가까이 사망</b><p>뉴욕타임스는 가자 보건당국을 인용해 18명, BBC는 의료진과 목격자를 인용해 20명이 숨졌다고 전했습니다. 이스라엘군은 팔레스타인 무장대원 여러 명을 사살했다고 밝혔습니다.</p><p class="src"><a href="https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html" rel="noopener">뉴욕타임스</a>, <a href="https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss" rel="noopener">BBC</a></p></div>
+<div class="brief"><b>캘리포니아 겨울 폭풍에 로즈볼 사상 처음 연기</b><p>새해 첫날 로스앤젤레스에 폭우와 토네이도 위협이 겹쳐 100년 넘는 역사에서 처음으로 경기가 미뤄졌습니다. 남부 캘리포니아에서는 도로 침수와 산사태가 났고 홍수 경보가 유지되고 있습니다.</p><p class="src"><a href="https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&amp;at_campaign=rss" rel="noopener">BBC</a>, <a href="https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain" rel="noopener">The Guardian</a>, <a href="https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss" rel="noopener">알자지라</a></p></div>
+</section>
+<h2 class="part">깊이 읽기</h2>
+<article id="85a9135f">
+<h2>1. 작년 수출 1조1931억 달러, 역대 최대</h2>
+<p class="tag">국내 · 거시</p>
+<div class="gist"><ul>
+<li>전년보다 68.2% 늘어난 규모로, 산업통상부가 1일 잠정 집계한 수치입니다.</li>
+<li>반도체와 컴퓨터 두 품목의 수출액이 6000억 달러에 육박해 전체 수출의 절반을 차지했습니다.</li>
+<li>무역흑자는 4000억 달러를 돌파했고, 세계 수출 순위는 사상 처음으로 4위에 오를 전망입니다.</li>
+</ul></div>
+<p class="bit"><b>📈 1년 만에 1조 달러 시대:</b> 산업통상부의 &#x27;2026년 12월 및 연간 수출입 동향&#x27;에 따르면 지난해 수출은 1조1931억 달러로 잠정 집계됐습니다. 2025년에 사상 처음으로 7000억 달러를 돌파한 지 1년 만입니다.</p>
+<p class="bit"><b>🏭 반도체가 수출을 끌었다:</b> 지난해 반도체 수출액은 5342억달러로 2025년보다 208% 올랐습니다. 산업부는 인공지능 관련 수요 확대에 따른 메모리 고정가격 상승으로 높은 증가율을 보였다고 설명했습니다. 컴퓨터 수출액도 전년의 4배를 넘어섰습니다.</p>
+<p class="bit"><b>🌏 세계 4위 수출국이 눈앞:</b> 한국은 중국, 미국, 독일에 이어 사상 처음으로 세계 4위 수출 대국에 오를 것으로 전망됩니다. 무역흑자도 4000억 달러를 돌파해 종전 최대치의 4배를 웃돌았습니다.</p>
+<div class="terms">
+<p><b>메모리 고정가격</b> 반도체 회사가 큰 고객사에 메모리를 대량으로 공급할 때 계약으로 정하는 가격입니다.</p>
+</div>
+<p class="src"><a href="https://www.newsis.com/view/NISX20270101_0003932231" rel="noopener">뉴시스</a> · <a href="https://www.donga.com/news/Economy/article/all/20270101/135304534/2" rel="noopener">동아일보</a> · <a href="https://www.khan.co.kr/article/202701011304001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news" rel="noopener">경향신문</a></p>
+<div class="vote" data-aid="85a9135f" data-src="뉴시스" data-cat="거시" data-slot="domestic"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<article id="84f80c07">
+<h2>2. 조희대 대법원장 측, 직무정지 가처분 신청 준비</h2>
+<p class="tag">국내 · 제도</p>
+<div class="gist"><ul>
+<li>탄핵소추로 정지된 직무를 헌법재판소 최종 결정 전에 임시로 풀어 달라는 신청입니다.</li>
+<li>헌재가 탄핵심판에서 이런 가처분을 받아들인 전례는 없습니다.</li>
+<li>국회 탄핵소추단은 공수처 수사 기록 일부를 증거로 쓰기 위한 절차를 요청했고, 2차 변론준비기일은 오는 12일입니다.</li>
+</ul></div>
+<p class="bit"><b>⏳ 정년퇴임 전에 복귀하려면:</b> 조 대법원장 측은 정년퇴임(6월 5일) 전에 직무에 복귀하려면 조치가 필요하다는 입장입니다. 당초에는 변론 없이 사건을 각하해 달라고 요구하며 가처분은 신청하지 않았습니다.</p>
+<p class="bit"><b>⚖️ 조 대법원장 측: 위헌적 탄핵소추다:</b> 대리인단은 이번 탄핵소추가 재판을 대상으로 하는 위헌적 탄핵소추이며, 직무 정지를 목적으로 소추권을 남용한 것이라고 주장했습니다. 탄핵소추가 무효이니 직무 정지도 무효라는 논리입니다.</p>
+<p class="bit"><b>📂 수사 기록이 증거로 쓰일까:</b> 국회 탄핵소추단은 공수처의 일부 수사 기록에 대해 인증등본 송부 촉탁을 요청했습니다. 공수처는 지난해 10월 조 대법원장을 횡령 등 혐의로 수사해 달라는 고발장을 접수해 수사 중입니다. 소추단은 수사기관이 작성한 조서와 수사보고서는 신청 대상에서 제외했다고 밝혔습니다. 증거 채택 여부는 재판부가 결정합니다.</p>
+<p class="bit"><b>📜 헌재법 32조를 어떻게 읽나:</b> 헌재법 32조는 재판·소추 또는 범죄 수사가 진행 중인 사건의 기록에 대해 송부를 요구할 수 없다고 규정합니다. 조 대법원장 측 대리인단 관계자는 이 조항에 위반되는 증거는 채택되지 않는 것이 법의 취지에 부합한다고 말했습니다. 헌재는 박근혜·윤석열 전 대통령 탄핵 심판 때 원본이 아닌 복사본을 요구하는 것은 괜찮다고 해석해 수사 기록을 활용했습니다.</p>
+<p class="bit"><b>🏛️ 12일에 2차 변론준비기일:</b> 조 대법원장 측 대리인단은 오는 12일 2차 변론준비기일에서 증거 채택에 신중해야 한다는 입장을 거듭 밝힐 것으로 보입니다. 조국혁신당은 탄핵 심판에 필요하면 수사·재판 중인 기록도 확보할 수 있도록 한 헌재법 개정안을 발의했습니다.</p>
+<div class="terms">
+<p><b>효력정지 가처분</b> 최종 결정이 나오기 전까지 어떤 처분의 효력을 임시로 멈춰 달라고 요청하는 절차입니다.</p>
+<p><b>각하</b> 형식 요건을 갖추지 못했다고 보고 내용을 따지지 않은 채 사건을 끝내는 결정입니다.</p>
+<p><b>변론준비기일</b> 본격적인 변론에 앞서 쟁점과 증거를 정리하는 절차입니다.</p>
+<p><b>인증등본 송부 촉탁</b> 다른 기관이 가진 기록의 증거능력을 갖춘 복사본을 보내 달라고 재판부를 통해 요청하는 절차입니다.</p>
+</div>
+<p class="src"><a href="https://www.donga.com/news/Society/article/all/20270101/135304515/2" rel="noopener">동아일보</a> · <a href="https://www.yna.co.kr/view/AKR20270101069400004" rel="noopener">연합뉴스</a></p>
+<div class="vote" data-aid="84f80c07" data-src="동아일보" data-cat="제도" data-slot="domestic"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<article id="c0607a15">
+<h2>3. 올해 전기차 세제 혜택 최대 193만원 축소</h2>
+<p class="tag">국내 · 제도</p>
+<div class="gist"><ul>
+<li>전기차 세제 혜택은 최대 569만원에서 376만원으로 줄고, 하이브리드차의 최대 100만원 혜택은 사라졌습니다.</li>
+<li>과세표준이 4000만원 이하인 전기차는 올해도 개별소비세를 내지 않아, 늘어나는 부담은 취득세 최대 50만원입니다.</li>
+<li>개별소비세는 계약일이 아니라 차가 공장이나 보세구역에서 나온 날을 기준으로 매깁니다.</li>
+</ul></div>
+<p class="bit"><b>💸 감면 한도가 이만큼 줄었다:</b> 전기차 취득세 감면 한도는 지난해 140만원에서 올해 90만원으로, 개별소비세 감면 한도는 300만원에서 200만원으로 낮아졌습니다. 교육세와 부가가치세까지 더한 혜택은 최대 569만원에서 376만원이 됩니다. 내년에는 213만원, 2029년에는 70만원만 남습니다.</p>
+<p class="bit"><b>🏛️ 취득세 감면은 3년 연장됐다:</b> 정부는 지난달 31일 밤 임시 국무회의를 열어 전기차 취득세 감면을 2029년 말까지 3년 연장하는 지방세특례제한법 개정 공포안을 의결했습니다. 개별소비세 감면 한도는 내년 100만원으로 줄어든 뒤 2029년 종료됩니다.</p>
+<p class="bit"><b>🚗 193만원을 다 내는 건 고가 전기차:</b> 과세표준이 4000만원 이하면 올해도 개별소비세를 내지 않습니다. 4895만원인 기아 EV3 GT라인 롱레인지도 개별소비세가 전액 감면되는 수준입니다. 과세표준이 6000만원 이상인 고가 전기차여야 193만원을 모두 더 내게 됩니다.</p>
+<p class="bit"><b>🔋 하이브리드는 감면이 끝났다:</b> 하이브리드차는 2009년 도입된 개별소비세 감면이 지난해 말 종료돼 최대 100만원이던 혜택이 사라졌습니다. 현대차 신형 싼타페 하이브리드 기본 모델은 4214만원에서 4314만원으로 오르는 셈입니다. 플러그인하이브리드차도 마찬가지입니다.</p>
+<p class="bit"><b>📅 계약 전에 반출일부터 확인:</b> 지난해 계약했어도 올해 반출됐다면 줄어든 혜택을 적용받습니다. 반대로 지난해 반출된 재고차는 올해 사도 종전 개별소비세 감면을 받을 수 있습니다. 전기차 취득세는 차를 취득한 날이 기준이어서 재고차라도 올해 한도가 적용됩니다.</p>
+<p class="bit"><b>💰 보조금 지침도 변수다:</b> 정부는 올해 보조금 지원 물량을 30만대에서 43만대로 늘립니다. 다만 보조금을 전액 주는 차량 기본가격은 5300만원 미만에서 5000만원 미만으로 낮출 예정입니다. 이대로 확정되면 5000만원 이상 5300만원 미만 차량은 보조금이 절반으로 깎입니다.</p>
+<div class="terms">
+<p><b>개별소비세</b> 자동차처럼 특정 물품을 살 때 붙는 세금입니다.</p>
+<p><b>과세표준</b> 세금을 매기는 기준이 되는 금액입니다.</p>
+<p><b>취득세</b> 자동차나 부동산 같은 자산을 취득할 때 내는 지방세입니다.</p>
+</div>
+<p class="src"><a href="https://www.khan.co.kr/article/202701011113001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news" rel="noopener">경향신문</a> · <a href="https://www.mk.co.kr/news/economy/12247933" rel="noopener">매일경제</a></p>
+<div class="vote" data-aid="c0607a15" data-src="경향신문" data-cat="제도" data-slot="domestic"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<article id="ae264a5b">
+<h2>4. 북한, 지대공미사일 공장 공개하며 요격 성공 주장</h2>
+<p class="tag">국내 · 외교안보</p>
+<div class="gist"><ul>
+<li>북한이 탄도미사일 요격에 성공했다고 주장한 것은 처음으로 보입니다.</li>
+<li>김정은 위원장은 지난달 30일 군수공장을 현지 지도하며 12월 16일 요격에 성공했다고 말했고, 실제 성공 여부는 확인되지 않았습니다.</li>
+<li>합동참모본부는 12월 16일 발사 초기부터 관련 동향을 감시 추적하고 있었다고 밝혔습니다.</li>
+</ul></div>
+<p class="bit"><b>🚀 12월 16일 발사가 요격 시험이었다:</b> 12월 16일은 북한이 평안북도 정주 일대에서 서해상으로 근거리 탄도미사일을 포함한 발사체 여러 발을 발사한 날입니다. 북한은 당시 관련 보도를 내놓지 않았다가 이번에 김 위원장 언급으로 요격 시험 사실을 공개했습니다. 김 위원장은 &quot;매우 높은 명중률을 보여주었다&quot;고 말했습니다.</p>
+<p class="bit"><b>🏭 생산 공정을 사진으로 보여줬다:</b> 조선중앙통신이 공개한 사진에는 조종날개 조립과 X선 검사, 발사관 탑재 등 생산 과정으로 분석되는 장면이 담겼습니다. 신종우 한국국방안보포럼 사무총장은 지대공미사일 현대화 생산시설과 신형 다기능 레이더, 전자파 시험장이 처음 공개됐다고 분석했습니다.</p>
+<p class="bit"><b>🛡️ 왜 방공 능력을 내세우나:</b> 기존 공격용 미사일의 성능개량에 집중해 온 북한이 그동안 미흡했던 방공능력 발전에도 박차를 가하는 것으로 보입니다. 신 총장은 한미 공군력과 한국군의 현무 계열 탄도미사일을 방어하기 위한 생산 능력을 과시한 것이라고 평가했습니다. 홍민 통일연구원 선임연구위원은 대공 미사일 체계가 없는 쿠바와 달리 북한 상공을 공습하기는 쉽지 않다는 것을 미국에 보여주려는 의도일 수 있다고 말했습니다.</p>
+<p class="bit"><b>🇷🇺 러시아 기술 이전이냐 자체 기술이냐:</b> 신 총장은 북한이 러시아의 S-300·S-400, 토르 등을 모방 생산하는 것으로 보이며, 탄도탄 요격 기술도 러시아와의 군사 협력에 따라 이전받았을 가능성이 크다고 분석했습니다. 김 위원장은 누구의 방조를 받는 것처럼 표현하는 것은 기술력에 대한 인정이 두렵거나 정보가 부실하기 때문이라고 주장했습니다.</p>
+<p class="bit"><b>🚢 같은 날 남포조선소도 찾았다:</b> 김 위원장은 같은 날 남포조선소를 찾아 중요 함선 건조 실태를 파악했습니다. 신 총장은 공개된 사진 속 군함을 1만t급 &#x27;전략유도탄 순양함&#x27;으로 추정했습니다. 김 위원장은 지난해 6월 최현호 취역식에서 최현급 이상의 수상함을 매년 2척씩 건조하겠다고 밝혔습니다.</p>
+<div class="terms">
+<p><b>지대공미사일</b> 땅에서 쏘아 공중의 항공기나 미사일을 맞히는 미사일입니다.</p>
+<p><b>탄도미사일</b> 로켓으로 높이 올라간 뒤 포물선을 그리며 떨어져 목표를 맞히는 미사일입니다.</p>
+</div>
+<p class="src"><a href="https://www.yna.co.kr/view/AKR20270101024151504" rel="noopener">연합뉴스</a> · <a href="https://www.khan.co.kr/article/202701011147001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=politic_news" rel="noopener">경향신문</a> · <a href="https://www.donga.com/news/Politics/article/all/20270101/135304526/2" rel="noopener">동아일보</a></p>
+<div class="vote" data-aid="ae264a5b" data-src="연합뉴스" data-cat="외교안보" data-slot="domestic"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<article id="86f7496c">
+<h2>5. 지방 미분양 5만2335가구, 1년 8개월 만에 최대</h2>
+<p class="tag">국내 · 시장</p>
+<div class="gist"><ul>
+<li>지난해 11월 말 기준으로 전월보다 2113가구(4.2%) 늘었고, 부산에서 한 달 새 1700가구 넘게 늘어난 영향이 컸습니다.</li>
+<li>전국 미분양 주택 6만8901가구 중 76.0%가 지방에 몰려 있습니다.</li>
+<li>수도권은 1만6566가구로 3.6% 줄었습니다.</li>
+</ul></div>
+<p class="bit"><b>📍 충남에 가장 많이 쌓였다:</b> 국토교통부의 &#x27;2026년 11월 주택통계&#x27;를 보면 지방 미분양은 2025년 3월(5만2392가구) 이후 가장 많습니다. 지방에서는 충남이 1만1259가구로 가장 많았습니다. 부산(8391가구), 경남(6857가구), 경북(5450가구)이 뒤를 이었습니다.</p>
+<p class="bit"><b>📈 증가 폭은 부산이 가장 컸다:</b> 부산 미분양 주택은 지난해 8월부터 석 달 연속 줄었다가 11월에 1766가구(26.7%) 늘었습니다. 전남광주는 607가구(17.7%), 대구는 252가구(7.1%) 증가했습니다.</p>
+<p class="bit"><b>🏚️ 다 짓고도 안 팔린 집은 대구가 최다:</b> 준공 후 미분양 주택은 전국 2만7497가구로 전월보다 0.2% 줄었습니다. 이 중 83.0%인 2만2829가구가 지방에 있습니다. 지역별로는 대구가 3008가구로 가장 많았습니다.</p>
+<div class="terms">
+<p><b>준공 후 미분양</b> 건물을 다 지은 뒤에도 팔리지 않고 남은 주택입니다.</p>
+</div>
+<p class="src"><a href="https://www.khan.co.kr/article/202701011544001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news" rel="noopener">경향신문</a></p>
+<div class="vote" data-aid="86f7496c" data-src="경향신문" data-cat="시장" data-slot="domestic"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<article id="279f0809">
+<h2>6. 빅테크 AI 이용 제한에 각국 자국산 AI 투입</h2>
+<p class="tag">국내 · 산업</p>
+<div class="gist"><ul>
+<li>미국 빅테크들이 요금제별로 성능에 차등을 두고 사용 목적까지 제한하면서 각국이 &#x27;AI 주권&#x27; 확보에 나섰습니다.</li>
+<li>한국은 이달 국산 사이버보안 AI를 현장에 시범 투입하고, 일본은 오는 4월 행정용 AI에 자국산 모델을 도입합니다.</li>
+<li>정부와 민간은 오는 7월 출범 예정인 &#x27;프런티어 AI&#x27; 합작기업에 2030년까지 9조원 이상을 투입합니다.</li>
+</ul></div>
+<p class="bit"><b>💸 요금제 따라 성능이 갈린다:</b> 구글의 월 7500원짜리 요금제에서는 &#x27;제미나이4 헬륨&#x27;만 선택할 수 있고, 최상위 모델인 &#x27;카본&#x27;을 쓰려면 월 11만9000원 이상을 내야 합니다. 미국 IT 전문매체 디인포메이션에 따르면 오픈AI는 올해 AI 학습·운영에 드는 컴퓨팅 비용으로만 최소 900억달러를 쓸 전망입니다. 예상 매출의 86%에 달합니다.</p>
+<p class="bit"><b>🔒 돈을 내도 마음대로 못 쓴다:</b> 앤트로픽은 지난달 출시한 &#x27;클로드 오퍼스 5.6&#x27;을 다른 AI에 대량의 데이터를 학습시키는 사전학습 연구에 쓰지 못하도록 했습니다. 오픈AI도 &#x27;보이저&#x27;를 통해 미공개 AI를 제공할 기업과 연구기관을 선별합니다. 배경훈 부총리 겸 과학기술정보통신부 장관은 지난달 30일 중국도 프론티어 모델은 공개하지 않으려는 추세라고 말했습니다.</p>
+<p class="bit"><b>🇰🇷 국산 AI는 기간산업부터 쓴다:</b> 합작기업의 경영은 민간에 맡기되 핵심 기술과 본사의 해외 이전은 원칙적으로 제한합니다. 개발한 AI는 국방·안보와 통신·에너지 등 기간산업에 우선 적용합니다.</p>
+<p class="bit"><b>👥 만들어도 써야 자립이다:</b> 청와대에 따르면 대국민 무료서비스 &#x27;모두의 AI&#x27;는 첫 열흘간 하루 평균 방문자 220만명 중 실제 이용자가 45만명에 그쳤습니다. 정부는 이달 말 추론 성능을 개선하고 복지 혜택 신청 등 공공서비스 연계를 확대할 계획입니다.</p>
+<div class="terms">
+<p><b>AI 주권</b> 한 나라가 다른 나라 기업에 기대지 않고 AI를 스스로 개발하고 운영할 수 있는 능력입니다.</p>
+<p><b>프론티어 모델</b> 그 시점에 성능이 가장 앞선 최첨단 AI 모델입니다.</p>
+</div>
+<p class="src"><a href="https://www.khan.co.kr/article/202701011454001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news" rel="noopener">경향신문</a></p>
+<div class="vote" data-aid="279f0809" data-src="경향신문" data-cat="산업" data-slot="domestic"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<article id="5bb84ed3">
+<h2>7. 미국·이스라엘, 이란 공습 재개</h2>
+<p class="tag">해외 · 외교안보</p>
+<div class="gist"><ul>
+<li>트럼프 대통령이 소셜미디어에서 미사일, 항공기, 드론을 동원한 공격을 확인했고, 테헤란과 마슈하드 등 주요 도시에서 폭발이 보고됐습니다.</li>
+<li>이스라엘군은 이란이 이스라엘을 향해 미사일을 발사했다고 밝혔습니다.</li>
+<li>국제유가가 다시 배럴당 100달러를 넘어설 수 있다는 우려가 커졌습니다.</li>
+</ul></div>
+<p class="bit"><b>💥 공습 규모는 아직 불분명하다:</b> 공습의 범위는 즉시 확인되지 않았고 미 국방부는 논평을 거부했습니다. 이스라엘 현지 언론은 이스라엘 항공기가 이란 동부 도시 마슈하드 공습에서 이란 최고지도자 모즈타바 하메네이의 암살을 시도했다고 보도했습니다.</p>
+<p class="bit"><b>⚠️ 에너지 시설 치면 다 부순다:</b> 트럼프 대통령은 트루스소셜에 현대 군사 시대에 보기 드문 공격을 했다고 썼습니다. 이란이 역내 에너지 시설을 공격하면 이란의 에너지와 기반시설, 경제를 동시에 파괴하겠다고 경고했습니다.</p>
+<p class="bit"><b>🏛️ 새 의회 출범 직전에 나온 공습:</b> 공습 소식은 민주당이 장악한 새 의회가 취임 선서를 하기까지 48시간이 채 남지 않은 시점에 나왔습니다. 민주당은 새 감독 권한으로 전쟁을 끝내겠다고 밝혀 왔습니다. 트럼프 대통령은 목요일 저녁 기자들에게 임박한 계획은 없다고 말했습니다.</p>
+<p class="bit"><b>🛢️ 호르무즈가 막히면 유가가 뛴다:</b> 머니투데이에 따르면 전 세계 원유 물동량의 약 5분의 1이 통과하는 호르무즈 해협의 운항 차질 가능성이 부각됐습니다. 이란이 주변 산유국의 에너지 시설로 보복 범위를 확대하면 글로벌 원유 공급에 상당한 충격이 불가피할 전망입니다.</p>
+<div class="terms">
+<p><b>호르무즈 해협</b> 페르시아만과 오만만을 잇는 좁은 바닷길로, 중동산 원유를 실은 배가 지나는 길목입니다.</p>
+</div>
+<p class="src"><a href="https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump" rel="noopener">The Guardian</a> · <a href="https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html" rel="noopener">뉴욕타임스</a> · <a href="https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike" rel="noopener">SCMP</a> · <a href="https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran" rel="noopener">NPR</a> · <a href="https://www.mt.co.kr/world/2027/01/02/2027010208383376867" rel="noopener">머니투데이</a> · <a href="https://www.chosun.com/international/us/2027/01/02/QNGFHFBKS5DRFBDEPVEGMH4QMA/" rel="noopener">조선일보</a></p>
+<div class="vote" data-aid="5bb84ed3" data-src="The Guardian" data-cat="외교안보" data-slot="world"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<article id="f98e7f95">
+<h2>8. 트럼프, 캐나다산 자동차 관세 35%로 인상</h2>
+<p class="tag">해외 · 산업</p>
+<div class="gist"><ul>
+<li>트럼프 대통령이 지난달 31일(현지 시간) 캐나다산 승용차 관세를 25%에서 35%로 올리는 포고문에 서명했고, 일주일 뒤 발효됩니다.</li>
+<li>캐나다산 핵심 자동차 부품에도 35% 관세가 붙습니다.</li>
+<li>포고문에는 캐나다뿐 아니라 대미 무역흑자국인 한국 등도 언급됐습니다.</li>
+</ul></div>
+<p class="bit"><b>🇺🇸 미국: 캐나다 보복 관세에 대응:</b> 백악관은 국가 안보를 지키고 미국 자동차 산업을 겨냥한 캐나다의 보복 관세에 대응하는 조치라고 밝혔습니다. 트럼프 대통령은 캐나다가 오랫동안 미국을 이용해 왔다고 말하면서도, 두 나라가 아마 합의할 것이라고 했습니다.</p>
+<p class="bit"><b>🇨🇦 카니 총리: 협정 위반이다:</b> 마크 카니 캐나다 총리는 이번 관세가 전적으로 부당하며 미국·캐나다·멕시코 협정에 따른 미국의 의무를 직접 위반한다고 했습니다. 그는 새 관세가 시행되면 북미 자동차 산업 전체가 피해를 입을 것이라고 썼습니다.</p>
+<p class="bit"><b>🏭 이미 생산과 판매가 줄고 있다:</b> 캐나다 은행 TD의 보고서에 따르면 캐나다 자동차 생산은 관세 첫해인 2025년 이후 5.4% 줄었습니다. 스텔란티스는 비용 관리를 위해 1월부터 캐나다, 미국, 멕시코 공장의 생산을 멈춥니다. 미국 자동차 회사들은 캐나다에서 만들고 조립한 부품에 의존합니다.</p>
+<p class="bit"><b>🇰🇷 한국도 포고문에 언급됐다:</b> 동아일보에 따르면 이 포고문에는 캐나다뿐 아니라 대미 무역흑자국인 한국 등도 언급됐습니다. 북미 자동차 산업은 중국 다음으로 큰 세계 2위 규모이며 캐나다, 미국, 멕시코에 걸쳐 깊이 통합돼 있습니다.</p>
+<div class="terms">
+<p><b>포고문</b> 미국 대통령이 관세 같은 조치를 공식적으로 선언하는 문서입니다.</p>
+<p><b>보복 관세</b> 상대 나라가 매긴 관세에 맞서 그 나라 물품에 매기는 관세입니다.</p>
+</div>
+<p class="src"><a href="https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss" rel="noopener">BBC</a> · <a href="https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html" rel="noopener">뉴욕타임스</a> · <a href="https://www.donga.com/news/Inter/article/all/20270101/135304528/2" rel="noopener">동아일보</a> · <a href="https://www.newsis.com/view/NISX20270101_0003932320" rel="noopener">뉴시스</a></p>
+<div class="vote" data-aid="f98e7f95" data-src="BBC" data-cat="산업" data-slot="world"><button type="button" data-v="up" aria-pressed="false">&#128077;</button><button type="button" data-v="down" aria-pressed="false">&#128078;</button></div>
+</article>
+<script>
+(function () {
+  var URL_ = "https://script.google.com/macros/s/AKfycbyKHE-fDyJBgGaeqSsSNHXRN2mdZN3mt1lYrVJUdyvs2GzAuAvyZCQjvb_5urshUKna1A/exec", DATE = "2027-01-02", KEY = "news-vote-" + DATE;
+  var saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+
+  function paint(box, v) {
+    box.querySelectorAll("button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.v === v));
+    });
+  }
+  function send(box, v) {
+    var q = new URLSearchParams({
+      aid: box.dataset.aid, v: v, d: DATE,
+      src: box.dataset.src, cat: box.dataset.cat, sl: box.dataset.slot
+    });
+    var url = URL_ + (URL_.indexOf("?") < 0 ? "?" : "&") + q.toString();
+    try { fetch(url, {mode: "no-cors", keepalive: true}); }
+    catch (e) { new Image().src = url; }
+  }
+
+  document.querySelectorAll(".vote").forEach(function (box) {
+    if (saved[box.dataset.aid]) paint(box, saved[box.dataset.aid]);
+    box.querySelectorAll("button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var v = b.dataset.v;
+        paint(box, v);
+        saved[box.dataset.aid] = v;
+        try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+        send(box, v);
+      });
+    });
+  });
+})();
+</script>
+<footer><a href="https://joonwonchoi.github.io/daily-news/">지난 뉴스 모아보기</a></footer>
+</body></html>
